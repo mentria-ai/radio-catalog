@@ -1,0 +1,112 @@
+{
+ "id": "fma-1000handz-gaming",
+ "title": "Electronic / Gaming Instrumentals",
+ "artist": "1000 Handz",
+ "source": "fma",
+ "license": "CC BY 4.0",
+ "mood": "gaming",
+ "energy": 0.8,
+ "tracks": [
+  {
+   "id": "9dcc10c5",
+   "file": "fma-1000handz-gaming_galactic.opus",
+   "title": "Galactic",
+   "artist": "1000 Handz",
+   "duration_sec": 237,
+   "art": "art/fma-1000handz-gaming.jpg",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-electronicgaming-instrumentals/galactic/",
+   "credit": "1000 Handz - Galactic (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "de94536f",
+   "file": "fma-1000handz-gaming_loyalty.opus",
+   "title": "Loyalty",
+   "artist": "1000 Handz",
+   "duration_sec": 185,
+   "art": "art/fma-1000handz-gaming.jpg",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-electronicgaming-instrumentals/loyalty-3/",
+   "credit": "1000 Handz - Loyalty (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "73b02e8d",
+   "file": "fma-1000handz-gaming_march-on.opus",
+   "title": "March On",
+   "artist": "1000 Handz",
+   "duration_sec": 124,
+   "art": "art/fma-1000handz-gaming.jpg",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-electronicgaming-instrumentals/march-on/",
+   "credit": "1000 Handz - March On (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "df5bc6d5",
+   "file": "fma-1000handz-gaming_motherboard.opus",
+   "title": "Motherboard",
+   "artist": "1000 Handz",
+   "duration_sec": 116,
+   "art": "art/fma-1000handz-gaming.jpg",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-electronicgaming-instrumentals/motherboard-1/",
+   "credit": "1000 Handz - Motherboard (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "261f6d6d",
+   "file": "fma-1000handz-gaming_peculiar.opus",
+   "title": "Peculiar",
+   "artist": "1000 Handz",
+   "duration_sec": 128,
+   "art": "art/fma-1000handz-gaming.jpg",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-electronicgaming-instrumentals/peculiar/",
+   "credit": "1000 Handz - Peculiar (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "cb5e45a5",
+   "file": "fma-1000handz-gaming_recharge.opus",
+   "title": "Recharge",
+   "artist": "1000 Handz",
+   "duration_sec": 139,
+   "art": "art/fma-1000handz-gaming.jpg",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-electronicgaming-instrumentals/recharge-1/",
+   "credit": "1000 Handz - Recharge (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "2952f06f",
+   "file": "fma-1000handz-gaming_reps.opus",
+   "title": "Reps",
+   "artist": "1000 Handz",
+   "duration_sec": 129,
+   "art": "art/fma-1000handz-gaming.jpg",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-electronicgaming-instrumentals/reps/",
+   "credit": "1000 Handz - Reps (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "536b5d40",
+   "file": "fma-1000handz-gaming_serious-play.opus",
+   "title": "Serious Play",
+   "artist": "1000 Handz",
+   "duration_sec": 138,
+   "art": "art/fma-1000handz-gaming.jpg",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-electronicgaming-instrumentals/serious-play/",
+   "credit": "1000 Handz - Serious Play (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "e9ea8373",
+   "file": "fma-1000handz-gaming_unlimited.opus",
+   "title": "Unlimited",
+   "artist": "1000 Handz",
+   "duration_sec": 261,
+   "art": "art/fma-1000handz-gaming.jpg",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-electronicgaming-instrumentals/unlimited/",
+   "credit": "1000 Handz - Unlimited (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "d12a88cf",
+   "file": "fma-1000handz-gaming_vortex.opus",
+   "title": "Vortex",
+   "artist": "1000 Handz",
+   "duration_sec": 177,
+   "art": "art/fma-1000handz-gaming.jpg",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-electronicgaming-instrumentals/vortex-3/",
+   "credit": "1000 Handz - Vortex (CC BY 4.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-1000handz-gaming.jpg"
+}

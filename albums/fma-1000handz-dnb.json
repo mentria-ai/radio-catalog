@@ -1,0 +1,62 @@
+{
+ "id": "fma-1000handz-dnb",
+ "title": "Drum & Bass Instrumentals",
+ "artist": "1000 Handz",
+ "source": "fma",
+ "license": "CC BY 4.0",
+ "mood": "dnb",
+ "energy": 0.9,
+ "tracks": [
+  {
+   "id": "8945b23b",
+   "file": "fma-1000handz-dnb_long-distance.opus",
+   "title": "Long Distance",
+   "artist": "1000 Handz",
+   "duration_sec": 239,
+   "art": "art/fma-1000handz-dnb.jpg",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-drum-bass-instrumentals/long-distance-1/",
+   "credit": "1000 Handz - Long Distance (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "02e6dbe7",
+   "file": "fma-1000handz-dnb_overpower.opus",
+   "title": "Overpower",
+   "artist": "1000 Handz",
+   "duration_sec": 181,
+   "art": "art/fma-1000handz-dnb.jpg",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-drum-bass-instrumentals/overpower/",
+   "credit": "1000 Handz - Overpower (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "82a8e6a9",
+   "file": "fma-1000handz-dnb_relativity.opus",
+   "title": "Relativity",
+   "artist": "1000 Handz",
+   "duration_sec": 200,
+   "art": "art/fma-1000handz-dnb.jpg",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-drum-bass-instrumentals/relativity/",
+   "credit": "1000 Handz - Relativity (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "a0de3100",
+   "file": "fma-1000handz-dnb_superwave.opus",
+   "title": "Superwave",
+   "artist": "1000 Handz",
+   "duration_sec": 205,
+   "art": "art/fma-1000handz-dnb.jpg",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-drum-bass-instrumentals/superwave/",
+   "credit": "1000 Handz - Superwave (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "c6da9a72",
+   "file": "fma-1000handz-dnb_unity.opus",
+   "title": "Unity",
+   "artist": "1000 Handz",
+   "duration_sec": 208,
+   "art": "art/fma-1000handz-dnb.jpg",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-drum-bass-instrumentals/unity-1/",
+   "credit": "1000 Handz - Unity (CC BY 4.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-1000handz-dnb.jpg"
+}

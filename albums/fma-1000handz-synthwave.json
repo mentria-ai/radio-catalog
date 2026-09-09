@@ -1,0 +1,62 @@
+{
+ "id": "fma-1000handz-synthwave",
+ "title": "Synthwave Instrumentals",
+ "artist": "1000 Handz",
+ "source": "fma",
+ "license": "CC BY 4.0",
+ "mood": "synthwave",
+ "energy": 0.7,
+ "tracks": [
+  {
+   "id": "8974a4eb",
+   "file": "fma-1000handz-synthwave_future-nostalgia.opus",
+   "title": "Future Nostalgia",
+   "artist": "1000 Handz",
+   "duration_sec": 77,
+   "art": "art/fma-1000handz-synthwave.jpg",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-synthwave-instrumentals/future-nostalgia/",
+   "credit": "1000 Handz - Future Nostalgia (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "ec1feb52",
+   "file": "fma-1000handz-synthwave_midnight-circuit.opus",
+   "title": "Midnight Circuit",
+   "artist": "1000 Handz",
+   "duration_sec": 137,
+   "art": "art/fma-1000handz-synthwave.jpg",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-synthwave-instrumentals/midnight-circuit/",
+   "credit": "1000 Handz - Midnight Circuit (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "7840989a",
+   "file": "fma-1000handz-synthwave_night-drive.opus",
+   "title": "Night Drive",
+   "artist": "1000 Handz",
+   "duration_sec": 135,
+   "art": "art/fma-1000handz-synthwave.jpg",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-synthwave-instrumentals/night-drive-4/",
+   "credit": "1000 Handz - Night Drive (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "e778f3ce",
+   "file": "fma-1000handz-synthwave_the-alchemist.opus",
+   "title": "The Alchemist",
+   "artist": "1000 Handz",
+   "duration_sec": 170,
+   "art": "art/fma-1000handz-synthwave.jpg",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-synthwave-instrumentals/the-alchemist/",
+   "credit": "1000 Handz - The Alchemist (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "cc91091f",
+   "file": "fma-1000handz-synthwave_the-chase.opus",
+   "title": "The Chase",
+   "artist": "1000 Handz",
+   "duration_sec": 144,
+   "art": "art/fma-1000handz-synthwave.jpg",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-synthwave-instrumentals/the-chase-4/",
+   "credit": "1000 Handz - The Chase (CC BY 4.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-1000handz-synthwave.jpg"
+}
