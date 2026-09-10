@@ -46,6 +46,7 @@ def main():
         artist = c.get("artist") or tags.get("artist") or a.artist
         tid = hashlib.sha1((a.album + "/" + f).encode()).hexdigest()[:8]
         base = "%s_%s" % (a.album, slug(title))
+        if any(tr["file"] == base + ".opus" for tr in album["tracks"]): base += "-" + tid
         out_audio = os.path.join(tracks_dir, base + ".opus")
         r = run(["ffmpeg", "-y", "-i", src, "-vn", "-c:a", "libopus", "-b:a", "80k", "-map_metadata", "-1", out_audio])
         if r.returncode: sys.exit("ffmpeg failed on " + f + ": " + r.stderr[-300:])
