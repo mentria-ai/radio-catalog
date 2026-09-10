@@ -1,0 +1,72 @@
+{
+ "id": "fma-nature-connection-the-art-of-overthinking",
+ "title": "The Art of Overthinking",
+ "artist": "Nature Connection",
+ "source": "fma",
+ "license": "CC BY 4.0",
+ "mood": "downtempo",
+ "energy": 0.5,
+ "tracks": [
+  {
+   "id": "d4ade9d4",
+   "file": "fma-nature-connection-the-art-of-overthinking_lagrange-points.opus",
+   "title": "Lagrange Points",
+   "artist": "Nature Connection",
+   "duration_sec": 247,
+   "art": "art/fma-nature-connection-the-art-of-overthinking.jpg",
+   "url": "https://freemusicarchive.org/music/nature-connection/the-art-of-overthinking/lagrange-points/",
+   "credit": "Nature Connection - Lagrange Points (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "152b39c5",
+   "file": "fma-nature-connection-the-art-of-overthinking_lift-off.opus",
+   "title": "Lift Off",
+   "artist": "Nature Connection",
+   "duration_sec": 273,
+   "art": "art/fma-nature-connection-the-art-of-overthinking.jpg",
+   "url": "https://freemusicarchive.org/music/nature-connection/the-art-of-overthinking/lift-off/",
+   "credit": "Nature Connection - Lift Off (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "699570d4",
+   "file": "fma-nature-connection-the-art-of-overthinking_my-head-is-broken.opus",
+   "title": "My Head Is Broken",
+   "artist": "Nature Connection",
+   "duration_sec": 339,
+   "art": "art/fma-nature-connection-the-art-of-overthinking.jpg",
+   "url": "https://freemusicarchive.org/music/nature-connection/the-art-of-overthinking/my-head-is-broken/",
+   "credit": "Nature Connection - My Head Is Broken (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "b49d7e20",
+   "file": "fma-nature-connection-the-art-of-overthinking_northern-lights.opus",
+   "title": "Northern Lights",
+   "artist": "Nature Connection",
+   "duration_sec": 255,
+   "art": "art/fma-nature-connection-the-art-of-overthinking.jpg",
+   "url": "https://freemusicarchive.org/music/nature-connection/the-art-of-overthinking/northern-lights-1/",
+   "credit": "Nature Connection - Northern Lights (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "9fafc12b",
+   "file": "fma-nature-connection-the-art-of-overthinking_that-small-pond.opus",
+   "title": "That Small Pond",
+   "artist": "Nature Connection",
+   "duration_sec": 225,
+   "art": "art/fma-nature-connection-the-art-of-overthinking.jpg",
+   "url": "https://freemusicarchive.org/music/nature-connection/the-art-of-overthinking/that-small-pond/",
+   "credit": "Nature Connection - That Small Pond (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "8e3b9b33",
+   "file": "fma-nature-connection-the-art-of-overthinking_we-speak-the-same.opus",
+   "title": "We Speak The Same",
+   "artist": "Nature Connection",
+   "duration_sec": 227,
+   "art": "art/fma-nature-connection-the-art-of-overthinking.jpg",
+   "url": "https://freemusicarchive.org/music/nature-connection/the-art-of-overthinking/we-speak-the-same/",
+   "credit": "Nature Connection - We Speak The Same (CC BY 4.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-nature-connection-the-art-of-overthinking.jpg"
+}

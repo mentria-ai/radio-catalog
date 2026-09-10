@@ -1,0 +1,72 @@
+{
+ "id": "fma-a-cooper-the-unknown-2",
+ "title": "The Unknown 2",
+ "artist": "A. Cooper",
+ "source": "fma",
+ "license": "CC BY 4.0",
+ "mood": "chiptune",
+ "energy": 0.8,
+ "tracks": [
+  {
+   "id": "e3cc03b2",
+   "file": "fma-a-cooper-the-unknown-2_track-i.opus",
+   "title": "Track I",
+   "artist": "A. Cooper",
+   "duration_sec": 226,
+   "art": "art/fma-a-cooper-the-unknown-2.jpg",
+   "url": "https://freemusicarchive.org/music/a-cooper/the-unknown-2-2/track-i-2/",
+   "credit": "A. Cooper - Track I (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "6758ee6a",
+   "file": "fma-a-cooper-the-unknown-2_track-ii.opus",
+   "title": "Track II",
+   "artist": "A. Cooper",
+   "duration_sec": 212,
+   "art": "art/fma-a-cooper-the-unknown-2.jpg",
+   "url": "https://freemusicarchive.org/music/a-cooper/the-unknown-2-2/track-ii-2/",
+   "credit": "A. Cooper - Track II (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "58e50c4f",
+   "file": "fma-a-cooper-the-unknown-2_track-iii.opus",
+   "title": "Track III",
+   "artist": "A. Cooper",
+   "duration_sec": 257,
+   "art": "art/fma-a-cooper-the-unknown-2.jpg",
+   "url": "https://freemusicarchive.org/music/a-cooper/the-unknown-2-2/track-iii-2/",
+   "credit": "A. Cooper - Track III (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "79eb733c",
+   "file": "fma-a-cooper-the-unknown-2_track-iv.opus",
+   "title": "Track IV",
+   "artist": "A. Cooper",
+   "duration_sec": 238,
+   "art": "art/fma-a-cooper-the-unknown-2.jpg",
+   "url": "https://freemusicarchive.org/music/a-cooper/the-unknown-2-2/track-iv-2/",
+   "credit": "A. Cooper - Track IV (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "45b5ca0e",
+   "file": "fma-a-cooper-the-unknown-2_track-v.opus",
+   "title": "Track V",
+   "artist": "A. Cooper",
+   "duration_sec": 281,
+   "art": "art/fma-a-cooper-the-unknown-2.jpg",
+   "url": "https://freemusicarchive.org/music/a-cooper/the-unknown-2-2/track-v-2/",
+   "credit": "A. Cooper - Track V (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "fe18d2e9",
+   "file": "fma-a-cooper-the-unknown-2_track-vi.opus",
+   "title": "Track VI",
+   "artist": "A. Cooper",
+   "duration_sec": 186,
+   "art": "art/fma-a-cooper-the-unknown-2.jpg",
+   "url": "https://freemusicarchive.org/music/a-cooper/the-unknown-2-2/track-vi-2/",
+   "credit": "A. Cooper - Track VI (CC BY 4.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-a-cooper-the-unknown-2.jpg"
+}

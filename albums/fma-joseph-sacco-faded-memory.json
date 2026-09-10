@@ -1,0 +1,72 @@
+{
+ "id": "fma-joseph-sacco-faded-memory",
+ "title": "Faded Memory",
+ "artist": "Joseph Sacco",
+ "source": "fma",
+ "license": "CC BY 4.0",
+ "mood": "electronic",
+ "energy": 0.75,
+ "tracks": [
+  {
+   "id": "fbc7eaef",
+   "file": "fma-joseph-sacco-faded-memory_chrome-sunset-mp3.opus",
+   "title": "Chrome Sunset.mp3",
+   "artist": "Joseph Sacco",
+   "duration_sec": 209,
+   "art": "art/fma-joseph-sacco-faded-memory.jpg",
+   "url": "https://freemusicarchive.org/music/joseph-sacco/faded-memory/chrome-sunsetmp3/",
+   "credit": "Joseph Sacco - Chrome Sunset.mp3 (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "5e6ca002",
+   "file": "fma-joseph-sacco-faded-memory_cyber-haze-mp3.opus",
+   "title": "Cyber Haze.mp3",
+   "artist": "Joseph Sacco",
+   "duration_sec": 92,
+   "art": "art/fma-joseph-sacco-faded-memory.jpg",
+   "url": "https://freemusicarchive.org/music/joseph-sacco/faded-memory/cyber-hazemp3/",
+   "credit": "Joseph Sacco - Cyber Haze.mp3 (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "5538d38f",
+   "file": "fma-joseph-sacco-faded-memory_data-machine-mp3.opus",
+   "title": "Data Machine.mp3",
+   "artist": "Joseph Sacco",
+   "duration_sec": 196,
+   "art": "art/fma-joseph-sacco-faded-memory.jpg",
+   "url": "https://freemusicarchive.org/music/joseph-sacco/faded-memory/data-machinemp3/",
+   "credit": "Joseph Sacco - Data Machine.mp3 (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "3de488c7",
+   "file": "fma-joseph-sacco-faded-memory_harmony-within-mp3.opus",
+   "title": "Harmony Within.mp3",
+   "artist": "Joseph Sacco",
+   "duration_sec": 299,
+   "art": "art/fma-joseph-sacco-faded-memory.jpg",
+   "url": "https://freemusicarchive.org/music/joseph-sacco/faded-memory/harmony-withinmp3/",
+   "credit": "Joseph Sacco - Harmony Within.mp3 (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "3879e8d7",
+   "file": "fma-joseph-sacco-faded-memory_shadow-figure-mp3.opus",
+   "title": "Shadow Figure.mp3",
+   "artist": "Joseph Sacco",
+   "duration_sec": 219,
+   "art": "art/fma-joseph-sacco-faded-memory.jpg",
+   "url": "https://freemusicarchive.org/music/joseph-sacco/faded-memory/shadow-figuremp3/",
+   "credit": "Joseph Sacco - Shadow Figure.mp3 (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "01982964",
+   "file": "fma-joseph-sacco-faded-memory_static-arcade-mp3.opus",
+   "title": "Static Arcade.mp3",
+   "artist": "Joseph Sacco",
+   "duration_sec": 186,
+   "art": "art/fma-joseph-sacco-faded-memory.jpg",
+   "url": "https://freemusicarchive.org/music/joseph-sacco/faded-memory/static-arcademp3/",
+   "credit": "Joseph Sacco - Static Arcade.mp3 (CC BY 4.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-joseph-sacco-faded-memory.jpg"
+}

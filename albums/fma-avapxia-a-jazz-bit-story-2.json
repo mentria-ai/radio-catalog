@@ -1,0 +1,72 @@
+{
+ "id": "fma-avapxia-a-jazz-bit-story-2",
+ "title": "A Jazz-bit Story 2",
+ "artist": "AvapXia",
+ "source": "fma",
+ "license": "CC BY 4.0",
+ "mood": "chiptune",
+ "energy": 0.8,
+ "tracks": [
+  {
+   "id": "b996fcc6",
+   "file": "fma-avapxia-a-jazz-bit-story-2_boogie.opus",
+   "title": "Boogie!",
+   "artist": "AvapXia",
+   "duration_sec": 236,
+   "art": "art/fma-avapxia-a-jazz-bit-story-2_boogie.jpg",
+   "url": "https://freemusicarchive.org/music/avapxia/a-jazz-bit-story-2/boogie-1/",
+   "credit": "AvapXia - Boogie! (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "2583b697",
+   "file": "fma-avapxia-a-jazz-bit-story-2_cliff-jumper.opus",
+   "title": "Cliff Jumper",
+   "artist": "AvapXia",
+   "duration_sec": 182,
+   "art": "art/fma-avapxia-a-jazz-bit-story-2_cliff-jumper.jpg",
+   "url": "https://freemusicarchive.org/music/avapxia/a-jazz-bit-story-2/cliff-jumper/",
+   "credit": "AvapXia - Cliff Jumper (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "75a76de3",
+   "file": "fma-avapxia-a-jazz-bit-story-2_downfall.opus",
+   "title": "Downfall",
+   "artist": "AvapXia",
+   "duration_sec": 209,
+   "art": "art/fma-avapxia-a-jazz-bit-story-2_downfall.jpg",
+   "url": "https://freemusicarchive.org/music/avapxia/a-jazz-bit-story-2/downfall/",
+   "credit": "AvapXia - Downfall (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "bc4da882",
+   "file": "fma-avapxia-a-jazz-bit-story-2_luna-s-run.opus",
+   "title": "Luna's Run",
+   "artist": "AvapXia",
+   "duration_sec": 150,
+   "art": "art/fma-avapxia-a-jazz-bit-story-2_luna-s-run.jpg",
+   "url": "https://freemusicarchive.org/music/avapxia/a-jazz-bit-story-2/lunas-run/",
+   "credit": "AvapXia - Luna's Run (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "50928144",
+   "file": "fma-avapxia-a-jazz-bit-story-2_skybound.opus",
+   "title": "Skybound",
+   "artist": "AvapXia",
+   "duration_sec": 186,
+   "art": "art/fma-avapxia-a-jazz-bit-story-2_skybound.jpg",
+   "url": "https://freemusicarchive.org/music/avapxia/a-jazz-bit-story-2/skybound/",
+   "credit": "AvapXia - Skybound (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "30b89f2e",
+   "file": "fma-avapxia-a-jazz-bit-story-2_time-and-soul.opus",
+   "title": "Time and Soul",
+   "artist": "AvapXia",
+   "duration_sec": 143,
+   "art": "art/fma-avapxia-a-jazz-bit-story-2_time-and-soul.jpg",
+   "url": "https://freemusicarchive.org/music/avapxia/a-jazz-bit-story-2/time-and-soul/",
+   "credit": "AvapXia - Time and Soul (CC BY 4.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-avapxia-a-jazz-bit-story-2.jpg"
+}

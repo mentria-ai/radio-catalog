@@ -1,0 +1,72 @@
+{
+ "id": "fma-tommaso-croce-quests-music-for-roleplaying",
+ "title": "Quests: Music for Roleplaying",
+ "artist": "Tommaso Croce",
+ "source": "fma",
+ "license": "CC BY 4.0",
+ "mood": "chiptune",
+ "energy": 0.8,
+ "tracks": [
+  {
+   "id": "f7e2d29a",
+   "file": "fma-tommaso-croce-quests-music-for-roleplaying_arena.opus",
+   "title": "arena",
+   "artist": "Tommaso Croce",
+   "duration_sec": 96,
+   "art": "art/fma-tommaso-croce-quests-music-for-roleplaying.jpg",
+   "url": "https://freemusicarchive.org/music/Dilating_Times/quests-music-for-roleplaying-1/arena-1/",
+   "credit": "Tommaso Croce - arena (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "bbd06547",
+   "file": "fma-tommaso-croce-quests-music-for-roleplaying_dark-alley.opus",
+   "title": "dark alley",
+   "artist": "Tommaso Croce",
+   "duration_sec": 125,
+   "art": "art/fma-tommaso-croce-quests-music-for-roleplaying.jpg",
+   "url": "https://freemusicarchive.org/music/Dilating_Times/quests-music-for-roleplaying-1/dark-alley-1/",
+   "credit": "Tommaso Croce - dark alley (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "ef29780e",
+   "file": "fma-tommaso-croce-quests-music-for-roleplaying_dark-alley-ii.opus",
+   "title": "dark alley II",
+   "artist": "Tommaso Croce",
+   "duration_sec": 110,
+   "art": "art/fma-tommaso-croce-quests-music-for-roleplaying.jpg",
+   "url": "https://freemusicarchive.org/music/Dilating_Times/quests-music-for-roleplaying-1/dark-alley-ii-1/",
+   "credit": "Tommaso Croce - dark alley II (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "6c1d36ad",
+   "file": "fma-tommaso-croce-quests-music-for-roleplaying_enter-the-castle.opus",
+   "title": "enter the castle",
+   "artist": "Tommaso Croce",
+   "duration_sec": 178,
+   "art": "art/fma-tommaso-croce-quests-music-for-roleplaying.jpg",
+   "url": "https://freemusicarchive.org/music/Dilating_Times/quests-music-for-roleplaying-1/enter-the-castle-1/",
+   "credit": "Tommaso Croce - enter the castle (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "9c7baf2a",
+   "file": "fma-tommaso-croce-quests-music-for-roleplaying_serene-village.opus",
+   "title": "serene village",
+   "artist": "Tommaso Croce",
+   "duration_sec": 112,
+   "art": "art/fma-tommaso-croce-quests-music-for-roleplaying.jpg",
+   "url": "https://freemusicarchive.org/music/Dilating_Times/quests-music-for-roleplaying-1/serene-village-1/",
+   "credit": "Tommaso Croce - serene village (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "9a792c6e",
+   "file": "fma-tommaso-croce-quests-music-for-roleplaying_the-quest-for-clues.opus",
+   "title": "the quest for clues",
+   "artist": "Tommaso Croce",
+   "duration_sec": 102,
+   "art": "art/fma-tommaso-croce-quests-music-for-roleplaying.jpg",
+   "url": "https://freemusicarchive.org/music/Dilating_Times/quests-music-for-roleplaying-1/the-quest-for-clues-1/",
+   "credit": "Tommaso Croce - the quest for clues (CC BY 4.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-tommaso-croce-quests-music-for-roleplaying.jpg"
+}

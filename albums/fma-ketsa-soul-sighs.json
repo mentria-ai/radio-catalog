@@ -1,0 +1,72 @@
+{
+ "id": "fma-ketsa-soul-sighs",
+ "title": "Soul Sighs",
+ "artist": "Ketsa",
+ "source": "fma",
+ "license": "CC BY 4.0",
+ "mood": "downtempo",
+ "energy": 0.5,
+ "tracks": [
+  {
+   "id": "6d5a878f",
+   "file": "fma-ketsa-soul-sighs_lots-of-sun.opus",
+   "title": "Lots of Sun",
+   "artist": "Ketsa",
+   "duration_sec": 154,
+   "art": "art/fma-ketsa-soul-sighs.jpg",
+   "url": "https://freemusicarchive.org/music/Ketsa/soul-sighs/lots-of-sun/",
+   "credit": "Ketsa - Lots of Sun (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "557c9b7c",
+   "file": "fma-ketsa-soul-sighs_love-you-the-same.opus",
+   "title": "Love you the Same",
+   "artist": "Ketsa",
+   "duration_sec": 177,
+   "art": "art/fma-ketsa-soul-sighs.jpg",
+   "url": "https://freemusicarchive.org/music/Ketsa/soul-sighs/love-you-the-same/",
+   "credit": "Ketsa - Love you the Same (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "1893443d",
+   "file": "fma-ketsa-soul-sighs_new-days-new-minutes.opus",
+   "title": "New Days New Minutes",
+   "artist": "Ketsa",
+   "duration_sec": 189,
+   "art": "art/fma-ketsa-soul-sighs.jpg",
+   "url": "https://freemusicarchive.org/music/Ketsa/soul-sighs/new-days-new-minutes/",
+   "credit": "Ketsa - New Days New Minutes (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "8a4db770",
+   "file": "fma-ketsa-soul-sighs_soul-folk.opus",
+   "title": "Soul Folk",
+   "artist": "Ketsa",
+   "duration_sec": 190,
+   "art": "art/fma-ketsa-soul-sighs.jpg",
+   "url": "https://freemusicarchive.org/music/Ketsa/soul-sighs/soul-folk/",
+   "credit": "Ketsa - Soul Folk (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "1ca8cc7d",
+   "file": "fma-ketsa-soul-sighs_thats-right-baby.opus",
+   "title": "Thats Right Baby",
+   "artist": "Ketsa",
+   "duration_sec": 193,
+   "art": "art/fma-ketsa-soul-sighs.jpg",
+   "url": "https://freemusicarchive.org/music/Ketsa/soul-sighs/thats-right-baby/",
+   "credit": "Ketsa - Thats Right Baby (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "07b97d35",
+   "file": "fma-ketsa-soul-sighs_time-falls-like-autumn-leaves.opus",
+   "title": "Time falls like Autumn Leaves",
+   "artist": "Ketsa",
+   "duration_sec": 160,
+   "art": "art/fma-ketsa-soul-sighs.jpg",
+   "url": "https://freemusicarchive.org/music/Ketsa/soul-sighs/time-falls-like-autumn-leaves/",
+   "credit": "Ketsa - Time falls like Autumn Leaves (CC BY 4.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-ketsa-soul-sighs.jpg"
+}

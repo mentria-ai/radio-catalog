@@ -1,0 +1,72 @@
+{
+ "id": "fma-aeahl-ringtones-from-a-lost-civilisation",
+ "title": "Ringtones from a Lost Civilisation",
+ "artist": "AEAHL",
+ "source": "fma",
+ "license": "CC BY 4.0",
+ "mood": "electronic",
+ "energy": 0.75,
+ "tracks": [
+  {
+   "id": "dabfab41",
+   "file": "fma-aeahl-ringtones-from-a-lost-civilisation_dancing-factory.opus",
+   "title": "Dancing Factory",
+   "artist": "AEAHL",
+   "duration_sec": 93,
+   "art": "art/fma-aeahl-ringtones-from-a-lost-civilisation.jpg",
+   "url": "https://freemusicarchive.org/music/aeahl/ringtones-from-a-lost-civilisation/dancing-factory/",
+   "credit": "AEAHL - Dancing Factory (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "aa424c5a",
+   "file": "fma-aeahl-ringtones-from-a-lost-civilisation_drowning-dentist-drill.opus",
+   "title": "Drowning Dentist Drill",
+   "artist": "AEAHL",
+   "duration_sec": 185,
+   "art": "art/fma-aeahl-ringtones-from-a-lost-civilisation.jpg",
+   "url": "https://freemusicarchive.org/music/aeahl/ringtones-from-a-lost-civilisation/drowning-dentist-drill/",
+   "credit": "AEAHL - Drowning Dentist Drill (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "d72c49d7",
+   "file": "fma-aeahl-ringtones-from-a-lost-civilisation_electronic-plain-chant.opus",
+   "title": "Electronic Plain Chant",
+   "artist": "AEAHL",
+   "duration_sec": 69,
+   "art": "art/fma-aeahl-ringtones-from-a-lost-civilisation.jpg",
+   "url": "https://freemusicarchive.org/music/aeahl/ringtones-from-a-lost-civilisation/electronic-plain-chant/",
+   "credit": "AEAHL - Electronic Plain Chant (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "1e38b4ea",
+   "file": "fma-aeahl-ringtones-from-a-lost-civilisation_holiday-gondola.opus",
+   "title": "Holiday Gondola",
+   "artist": "AEAHL",
+   "duration_sec": 91,
+   "art": "art/fma-aeahl-ringtones-from-a-lost-civilisation.jpg",
+   "url": "https://freemusicarchive.org/music/aeahl/ringtones-from-a-lost-civilisation/holiday-gondola/",
+   "credit": "AEAHL - Holiday Gondola (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "2aae3c06",
+   "file": "fma-aeahl-ringtones-from-a-lost-civilisation_sad-table-tennis-boat-call.opus",
+   "title": "Sad Table-Tennis Boat Call",
+   "artist": "AEAHL",
+   "duration_sec": 126,
+   "art": "art/fma-aeahl-ringtones-from-a-lost-civilisation.jpg",
+   "url": "https://freemusicarchive.org/music/aeahl/ringtones-from-a-lost-civilisation/sad-table-tennis-boat-call/",
+   "credit": "AEAHL - Sad Table-Tennis Boat Call (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "659b2b86",
+   "file": "fma-aeahl-ringtones-from-a-lost-civilisation_skeleton-dance.opus",
+   "title": "Skeleton Dance",
+   "artist": "AEAHL",
+   "duration_sec": 130,
+   "art": "art/fma-aeahl-ringtones-from-a-lost-civilisation.jpg",
+   "url": "https://freemusicarchive.org/music/aeahl/ringtones-from-a-lost-civilisation/skeleton-dance-1/",
+   "credit": "AEAHL - Skeleton Dance (CC BY 4.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-aeahl-ringtones-from-a-lost-civilisation.jpg"
+}

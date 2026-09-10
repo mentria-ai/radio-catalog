@@ -1,0 +1,72 @@
+{
+ "id": "fma-play-house-music",
+ "title": "Music",
+ "artist": "Play House",
+ "source": "fma",
+ "license": "CC0 1.0",
+ "mood": "house",
+ "energy": 0.8,
+ "tracks": [
+  {
+   "id": "dcea7c81",
+   "file": "fma-play-house-music_dj-play-house.opus",
+   "title": "DJ Play House",
+   "artist": "Play House",
+   "duration_sec": 130,
+   "art": "art/fma-play-house-music_dj-play-house.jpg",
+   "url": "https://freemusicarchive.org/music/play-house/music/dj-play-house/",
+   "credit": "Play House - DJ Play House (CC0 1.0) via Free Music Archive"
+  },
+  {
+   "id": "f3fa12ce",
+   "file": "fma-play-house-music_music.opus",
+   "title": "Music",
+   "artist": "Play House",
+   "duration_sec": 108,
+   "art": "art/fma-play-house-music_music.jpg",
+   "url": "https://freemusicarchive.org/music/play-house/music/music-4/",
+   "credit": "Play House - Music (CC0 1.0) via Free Music Archive"
+  },
+  {
+   "id": "adea8f7a",
+   "file": "fma-play-house-music_outdoor.opus",
+   "title": "Outdoor",
+   "artist": "Play House",
+   "duration_sec": 246,
+   "art": "art/fma-play-house-music_outdoor.jpg",
+   "url": "https://freemusicarchive.org/music/play-house/music/outdoor/",
+   "credit": "Play House - Outdoor (CC0 1.0) via Free Music Archive"
+  },
+  {
+   "id": "e7c50cfd",
+   "file": "fma-play-house-music_square.opus",
+   "title": "Square",
+   "artist": "Play House",
+   "duration_sec": 130,
+   "art": "art/fma-play-house-music_square.jpg",
+   "url": "https://freemusicarchive.org/music/play-house/music/square/",
+   "credit": "Play House - Square (CC0 1.0) via Free Music Archive"
+  },
+  {
+   "id": "68ee9584",
+   "file": "fma-play-house-music_toys.opus",
+   "title": "Toys",
+   "artist": "Play House",
+   "duration_sec": 223,
+   "art": "art/fma-play-house-music_toys.jpg",
+   "url": "https://freemusicarchive.org/music/play-house/music/toys/",
+   "credit": "Play House - Toys (CC0 1.0) via Free Music Archive"
+  },
+  {
+   "id": "85165b41",
+   "file": "fma-play-house-music_track.opus",
+   "title": "Track",
+   "artist": "Play House",
+   "duration_sec": 159,
+   "art": "art/fma-play-house-music_track.jpg",
+   "url": "https://freemusicarchive.org/music/play-house/music/track-11/",
+   "credit": "Play House - Track (CC0 1.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-play-house-music.jpg"
+}

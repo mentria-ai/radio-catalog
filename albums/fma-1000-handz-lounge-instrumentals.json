@@ -1,0 +1,72 @@
+{
+ "id": "fma-1000-handz-lounge-instrumentals",
+ "title": "Lounge Instrumentals",
+ "artist": "1000 Handz",
+ "source": "fma",
+ "license": "CC BY 4.0",
+ "mood": "electronic",
+ "energy": 0.75,
+ "tracks": [
+  {
+   "id": "aa7ceac8",
+   "file": "fma-1000-handz-lounge-instrumentals_blue-sky.opus",
+   "title": "Blue Sky",
+   "artist": "1000 Handz",
+   "duration_sec": 135,
+   "art": "art/fma-1000-handz-lounge-instrumentals.jpg",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-chillstudylounge-instrumentals/blue-sky-2/",
+   "credit": "1000 Handz - Blue Sky (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "05200a58",
+   "file": "fma-1000-handz-lounge-instrumentals_chapterz.opus",
+   "title": "Chapterz",
+   "artist": "1000 Handz",
+   "duration_sec": 182,
+   "art": "art/fma-1000-handz-lounge-instrumentals.jpg",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-chillstudylounge-instrumentals/chapterz/",
+   "credit": "1000 Handz - Chapterz (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "ad31537a",
+   "file": "fma-1000-handz-lounge-instrumentals_chill-out.opus",
+   "title": "Chill Out",
+   "artist": "1000 Handz",
+   "duration_sec": 184,
+   "art": "art/fma-1000-handz-lounge-instrumentals.jpg",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-chillstudylounge-instrumentals/chill-out-1/",
+   "credit": "1000 Handz - Chill Out (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "22801de2",
+   "file": "fma-1000-handz-lounge-instrumentals_midnight-in-c-minor.opus",
+   "title": "Midnight In C Minor",
+   "artist": "1000 Handz",
+   "duration_sec": 147,
+   "art": "art/fma-1000-handz-lounge-instrumentals.jpg",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-chillstudylounge-instrumentals/midnight-in-c-minor/",
+   "credit": "1000 Handz - Midnight In C Minor (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "35b9e8fd",
+   "file": "fma-1000-handz-lounge-instrumentals_reading-railroad.opus",
+   "title": "Reading Railroad",
+   "artist": "1000 Handz",
+   "duration_sec": 132,
+   "art": "art/fma-1000-handz-lounge-instrumentals.jpg",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-chillstudylounge-instrumentals/reading-railroad/",
+   "credit": "1000 Handz - Reading Railroad (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "8b0a56bd",
+   "file": "fma-1000-handz-lounge-instrumentals_tame-wild.opus",
+   "title": "Tame Wild",
+   "artist": "1000 Handz",
+   "duration_sec": 122,
+   "art": "art/fma-1000-handz-lounge-instrumentals.jpg",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-chillstudylounge-instrumentals/tame-wild/",
+   "credit": "1000 Handz - Tame Wild (CC BY 4.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-1000-handz-lounge-instrumentals.jpg"
+}

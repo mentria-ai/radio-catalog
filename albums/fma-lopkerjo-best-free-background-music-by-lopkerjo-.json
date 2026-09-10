@@ -1,0 +1,52 @@
+{
+ "id": "fma-lopkerjo-best-free-background-music-by-lopkerjo-",
+ "title": "Best Free Background Music by Lopkerjo Vol 01",
+ "artist": "Lopkerjo",
+ "source": "fma",
+ "license": "CC BY 4.0",
+ "mood": "electronic",
+ "energy": 0.75,
+ "tracks": [
+  {
+   "id": "ae55977c",
+   "file": "fma-lopkerjo-best-free-background-music-by-lopkerjo-_happy-afternoon-jazz-902.opus",
+   "title": "Happy Afternoon Jazz 902",
+   "artist": "Lopkerjo",
+   "duration_sec": 196,
+   "art": "art/fma-lopkerjo-best-free-background-music-by-lopkerjo-.jpg",
+   "url": "https://freemusicarchive.org/music/john-lopker/best-free-background-music-by-lopkerjo-vol-01/happy-afternoon-jazz-902/",
+   "credit": "Lopkerjo - Happy Afternoon Jazz 902 (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "322f4ddf",
+   "file": "fma-lopkerjo-best-free-background-music-by-lopkerjo-_mid-east-trance.opus",
+   "title": "Mid East Trance",
+   "artist": "Lopkerjo",
+   "duration_sec": 307,
+   "art": "art/fma-lopkerjo-best-free-background-music-by-lopkerjo-.jpg",
+   "url": "https://freemusicarchive.org/music/john-lopker/best-free-background-music-by-lopkerjo-vol-01/mid-east-trance/",
+   "credit": "Lopkerjo - Mid East Trance (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "c5eaad91",
+   "file": "fma-lopkerjo-best-free-background-music-by-lopkerjo-_south-african-shower.opus",
+   "title": "South African Shower",
+   "artist": "Lopkerjo",
+   "duration_sec": 229,
+   "art": "art/fma-lopkerjo-best-free-background-music-by-lopkerjo-.jpg",
+   "url": "https://freemusicarchive.org/music/john-lopker/best-free-background-music-by-lopkerjo-vol-01/south-african-shower/",
+   "credit": "Lopkerjo - South African Shower (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "92cc2d0a",
+   "file": "fma-lopkerjo-best-free-background-music-by-lopkerjo-_thai-love-song.opus",
+   "title": "Thai Love Song",
+   "artist": "Lopkerjo",
+   "duration_sec": 150,
+   "art": "art/fma-lopkerjo-best-free-background-music-by-lopkerjo-.jpg",
+   "url": "https://freemusicarchive.org/music/john-lopker/best-free-background-music-by-lopkerjo-vol-01/thai-love-song/",
+   "credit": "Lopkerjo - Thai Love Song (CC BY 4.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-lopkerjo-best-free-background-music-by-lopkerjo-.jpg"
+}

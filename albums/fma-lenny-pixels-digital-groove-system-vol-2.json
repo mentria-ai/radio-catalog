@@ -1,0 +1,72 @@
+{
+ "id": "fma-lenny-pixels-digital-groove-system-vol-2",
+ "title": "Digital Groove System Vol.2",
+ "artist": "Lenny Pixels",
+ "source": "fma",
+ "license": "CC BY 4.0",
+ "mood": "chiptune",
+ "energy": 0.8,
+ "tracks": [
+  {
+   "id": "fb35d67f",
+   "file": "fma-lenny-pixels-digital-groove-system-vol-2_funky-n-blinky-8bit.opus",
+   "title": "Funky n Blinky - 8bit",
+   "artist": "Lenny Pixels",
+   "duration_sec": 138,
+   "art": "art/fma-lenny-pixels-digital-groove-system-vol-2.jpg",
+   "url": "https://freemusicarchive.org/music/lenny-pixels/digital-groove-system-vol2/funky-n-blinky-8bit/",
+   "credit": "Lenny Pixels - Funky n Blinky - 8bit (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "bc22afd2",
+   "file": "fma-lenny-pixels-digital-groove-system-vol-2_motherboard-encore-8bit.opus",
+   "title": "Motherboard Encore - 8bit",
+   "artist": "Lenny Pixels",
+   "duration_sec": 131,
+   "art": "art/fma-lenny-pixels-digital-groove-system-vol-2.jpg",
+   "url": "https://freemusicarchive.org/music/lenny-pixels/digital-groove-system-vol2/motherboard-encore-8bit/",
+   "credit": "Lenny Pixels - Motherboard Encore - 8bit (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "10f758a6",
+   "file": "fma-lenny-pixels-digital-groove-system-vol-2_rhythm-charger-8bit.opus",
+   "title": "Rhythm Charger - 8bit",
+   "artist": "Lenny Pixels",
+   "duration_sec": 126,
+   "art": "art/fma-lenny-pixels-digital-groove-system-vol-2.jpg",
+   "url": "https://freemusicarchive.org/music/lenny-pixels/digital-groove-system-vol2/rhythm-charger-8bit/",
+   "credit": "Lenny Pixels - Rhythm Charger - 8bit (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "6e431858",
+   "file": "fma-lenny-pixels-digital-groove-system-vol-2_stay-connected-8bit.opus",
+   "title": "Stay Connected - 8bit",
+   "artist": "Lenny Pixels",
+   "duration_sec": 73,
+   "art": "art/fma-lenny-pixels-digital-groove-system-vol-2.jpg",
+   "url": "https://freemusicarchive.org/music/lenny-pixels/digital-groove-system-vol2/stay-connected-8bit/",
+   "credit": "Lenny Pixels - Stay Connected - 8bit (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "d0796ce9",
+   "file": "fma-lenny-pixels-digital-groove-system-vol-2_strange-signal-8bit.opus",
+   "title": "Strange Signal - 8bit",
+   "artist": "Lenny Pixels",
+   "duration_sec": 106,
+   "art": "art/fma-lenny-pixels-digital-groove-system-vol-2.jpg",
+   "url": "https://freemusicarchive.org/music/lenny-pixels/digital-groove-system-vol2/strange-signal-8bit/",
+   "credit": "Lenny Pixels - Strange Signal - 8bit (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "3fec4629",
+   "file": "fma-lenny-pixels-digital-groove-system-vol-2_the-beat-of-nuts-n-bolts-8bit.opus",
+   "title": "The Beat of Nuts n Bolts - 8bit",
+   "artist": "Lenny Pixels",
+   "duration_sec": 112,
+   "art": "art/fma-lenny-pixels-digital-groove-system-vol-2.jpg",
+   "url": "https://freemusicarchive.org/music/lenny-pixels/digital-groove-system-vol2/the-beat-of-nuts-n-bolts-8bit/",
+   "credit": "Lenny Pixels - The Beat of Nuts n Bolts - 8bit (CC BY 4.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-lenny-pixels-digital-groove-system-vol-2.jpg"
+}

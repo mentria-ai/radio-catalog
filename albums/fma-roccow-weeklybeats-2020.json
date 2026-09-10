@@ -1,0 +1,72 @@
+{
+ "id": "fma-roccow-weeklybeats-2020",
+ "title": "Weeklybeats 2020",
+ "artist": "RoccoW",
+ "source": "fma",
+ "license": "CC BY 4.0",
+ "mood": "chiptune",
+ "energy": 0.8,
+ "tracks": [
+  {
+   "id": "6ff17126",
+   "file": "fma-roccow-weeklybeats-2020_fear-of-failure.opus",
+   "title": "Fear of Failure",
+   "artist": "RoccoW",
+   "duration_sec": 121,
+   "art": "art/fma-roccow-weeklybeats-2020.jpg",
+   "url": "https://freemusicarchive.org/music/RoccoW/weeklybeats-2020/fear-of-failure/",
+   "credit": "RoccoW - Fear of Failure (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "29a00045",
+   "file": "fma-roccow-weeklybeats-2020_funk-modulator.opus",
+   "title": "Funk Modulator",
+   "artist": "RoccoW",
+   "duration_sec": 94,
+   "art": "art/fma-roccow-weeklybeats-2020.jpg",
+   "url": "https://freemusicarchive.org/music/RoccoW/weeklybeats-2020/funk-modulator/",
+   "credit": "RoccoW - Funk Modulator (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "e5457acf",
+   "file": "fma-roccow-weeklybeats-2020_grumpy-cats.opus",
+   "title": "Grumpy Cats",
+   "artist": "RoccoW",
+   "duration_sec": 221,
+   "art": "art/fma-roccow-weeklybeats-2020.jpg",
+   "url": "https://freemusicarchive.org/music/RoccoW/weeklybeats-2020/grumpy-cats/",
+   "credit": "RoccoW - Grumpy Cats (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "faff376a",
+   "file": "fma-roccow-weeklybeats-2020_new-game-minus.opus",
+   "title": "New Game Minus",
+   "artist": "RoccoW",
+   "duration_sec": 116,
+   "art": "art/fma-roccow-weeklybeats-2020.jpg",
+   "url": "https://freemusicarchive.org/music/RoccoW/weeklybeats-2020/new-game-minus/",
+   "credit": "RoccoW - New Game Minus (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "c7b7ef3e",
+   "file": "fma-roccow-weeklybeats-2020_time-in-the-key-of-desolation.opus",
+   "title": "Time In the Key of Desolation",
+   "artist": "RoccoW",
+   "duration_sec": 122,
+   "art": "art/fma-roccow-weeklybeats-2020.jpg",
+   "url": "https://freemusicarchive.org/music/RoccoW/weeklybeats-2020/time-in-the-key-of-desolation/",
+   "credit": "RoccoW - Time In the Key of Desolation (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "06c640ca",
+   "file": "fma-roccow-weeklybeats-2020_why-did-the-crow-cross-the-road.opus",
+   "title": "Why Did the Crow Cross the Road?",
+   "artist": "RoccoW",
+   "duration_sec": 118,
+   "art": "art/fma-roccow-weeklybeats-2020.jpg",
+   "url": "https://freemusicarchive.org/music/RoccoW/weeklybeats-2020/why-did-the-crow-cross-the-road/",
+   "credit": "RoccoW - Why Did the Crow Cross the Road? (CC BY 4.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-roccow-weeklybeats-2020.jpg"
+}

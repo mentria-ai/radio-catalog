@@ -1,0 +1,52 @@
+{
+ "id": "fma-edward-davis-keller-forever-never",
+ "title": "Forever Never",
+ "artist": "Edward Davis Keller",
+ "source": "fma",
+ "license": "CC BY 4.0",
+ "mood": "electronic",
+ "energy": 0.75,
+ "tracks": [
+  {
+   "id": "2180839f",
+   "file": "fma-edward-davis-keller-forever-never_forever-never-extended.opus",
+   "title": "Forever Never ( Extended )",
+   "artist": "Edward Davis Keller",
+   "duration_sec": 182,
+   "art": "art/fma-edward-davis-keller-forever-never_forever-never-extended.jpg",
+   "url": "https://freemusicarchive.org/music/edward-davis-keller/forever-never/forever-never-extended/",
+   "credit": "Edward Davis Keller - Forever Never ( Extended ) (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "f17bcbb9",
+   "file": "fma-edward-davis-keller-forever-never_forever-never-shortened.opus",
+   "title": "Forever Never ( Shortened )",
+   "artist": "Edward Davis Keller",
+   "duration_sec": 124,
+   "art": "art/fma-edward-davis-keller-forever-never_forever-never-shortened.jpg",
+   "url": "https://freemusicarchive.org/music/edward-davis-keller/forever-never/forever-never-shortened/",
+   "credit": "Edward Davis Keller - Forever Never ( Shortened ) (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "1bb204e1",
+   "file": "fma-edward-davis-keller-forever-never_sample-extended.opus",
+   "title": "Sample ( Extended )",
+   "artist": "Edward Davis Keller",
+   "duration_sec": 182,
+   "art": "art/fma-edward-davis-keller-forever-never_sample-extended.jpg",
+   "url": "https://freemusicarchive.org/music/edward-davis-keller/forever-never/sample-extended/",
+   "credit": "Edward Davis Keller - Sample ( Extended ) (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "4a6b6ac8",
+   "file": "fma-edward-davis-keller-forever-never_sample-shortened.opus",
+   "title": "Sample ( Shortened )",
+   "artist": "Edward Davis Keller",
+   "duration_sec": 124,
+   "art": "art/fma-edward-davis-keller-forever-never_sample-shortened.jpg",
+   "url": "https://freemusicarchive.org/music/edward-davis-keller/forever-never/sample-shortened/",
+   "credit": "Edward Davis Keller - Sample ( Shortened ) (CC BY 4.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-edward-davis-keller-forever-never.jpg"
+}

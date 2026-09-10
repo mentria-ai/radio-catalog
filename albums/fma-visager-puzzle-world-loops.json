@@ -1,0 +1,72 @@
+{
+ "id": "fma-visager-puzzle-world-loops",
+ "title": "Puzzle World (Loops)",
+ "artist": "Visager",
+ "source": "fma",
+ "license": "CC BY 4.0",
+ "mood": "chiptune",
+ "energy": 0.8,
+ "tracks": [
+  {
+   "id": "93d00742",
+   "file": "fma-visager-puzzle-world-loops_i-stand-in-the-water-looking-at-the-shore-loop.opus",
+   "title": "I Stand In The Water Looking At the Shore (Loop)",
+   "artist": "Visager",
+   "duration_sec": 233,
+   "art": "art/fma-visager-puzzle-world-loops.jpg",
+   "url": "https://freemusicarchive.org/music/Visager/puzzle-world-loops/i-stand-in-the-water-looking-at-the-shore-loop/",
+   "credit": "Visager - I Stand In The Water Looking At the Shore (Loop) (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "9c57c4ef",
+   "file": "fma-visager-puzzle-world-loops_l-o-a-m-loop.opus",
+   "title": "L O A M (Loop)",
+   "artist": "Visager",
+   "duration_sec": 186,
+   "art": "art/fma-visager-puzzle-world-loops.jpg",
+   "url": "https://freemusicarchive.org/music/Visager/puzzle-world-loops/l-o-a-m-loop/",
+   "credit": "Visager - L O A M (Loop) (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "48241f77",
+   "file": "fma-visager-puzzle-world-loops_moss-underfoot-loop.opus",
+   "title": "Moss Underfoot (Loop)",
+   "artist": "Visager",
+   "duration_sec": 96,
+   "art": "art/fma-visager-puzzle-world-loops.jpg",
+   "url": "https://freemusicarchive.org/music/Visager/puzzle-world-loops/moss-underfoot-loop/",
+   "credit": "Visager - Moss Underfoot (Loop) (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "132af82e",
+   "file": "fma-visager-puzzle-world-loops_surfacing-memories-loop.opus",
+   "title": "Surfacing Memories (Loop)",
+   "artist": "Visager",
+   "duration_sec": 256,
+   "art": "art/fma-visager-puzzle-world-loops.jpg",
+   "url": "https://freemusicarchive.org/music/Visager/puzzle-world-loops/surfacing-memories-loop/",
+   "credit": "Visager - Surfacing Memories (Loop) (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "b199a1f2",
+   "file": "fma-visager-puzzle-world-loops_tidal-dreams-loop.opus",
+   "title": "Tidal Dreams (Loop)",
+   "artist": "Visager",
+   "duration_sec": 127,
+   "art": "art/fma-visager-puzzle-world-loops.jpg",
+   "url": "https://freemusicarchive.org/music/Visager/puzzle-world-loops/tidal-dreams-loop/",
+   "credit": "Visager - Tidal Dreams (Loop) (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "7c5ba8a9",
+   "file": "fma-visager-puzzle-world-loops_where-is-everybody-loop.opus",
+   "title": "Where is Everybody (Loop)",
+   "artist": "Visager",
+   "duration_sec": 133,
+   "art": "art/fma-visager-puzzle-world-loops.jpg",
+   "url": "https://freemusicarchive.org/music/Visager/puzzle-world-loops/where-is-everybody-loop/",
+   "credit": "Visager - Where is Everybody (Loop) (CC BY 4.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-visager-puzzle-world-loops.jpg"
+}

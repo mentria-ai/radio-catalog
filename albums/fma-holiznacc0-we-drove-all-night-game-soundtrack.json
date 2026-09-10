@@ -1,0 +1,62 @@
+{
+ "id": "fma-holiznacc0-we-drove-all-night-game-soundtrack",
+ "title": "We Drove All Night - Game Soundtrack",
+ "artist": "HoliznaCC0",
+ "source": "fma",
+ "license": "CC0 1.0",
+ "mood": "chiptune",
+ "energy": 0.8,
+ "tracks": [
+  {
+   "id": "2aeb4e0a",
+   "file": "fma-holiznacc0-we-drove-all-night-game-soundtrack_extra-life-i-never-used.opus",
+   "title": "Extra Life I Never Used",
+   "artist": "HoliznaCC0",
+   "duration_sec": 188,
+   "art": "art/fma-holiznacc0-we-drove-all-night-game-soundtrack_extra-life-i-never-used.jpg",
+   "url": "https://freemusicarchive.org/music/holiznacc0/we-drove-all-night-game-soundtrack/extra-life-i-never-used/",
+   "credit": "HoliznaCC0 - Extra Life I Never Used (CC0 1.0) via Free Music Archive"
+  },
+  {
+   "id": "d9833264",
+   "file": "fma-holiznacc0-we-drove-all-night-game-soundtrack_side-quest-to-nowhere.opus",
+   "title": "Side Quest to Nowhere",
+   "artist": "HoliznaCC0",
+   "duration_sec": 237,
+   "art": "art/fma-holiznacc0-we-drove-all-night-game-soundtrack_side-quest-to-nowhere.jpg",
+   "url": "https://freemusicarchive.org/music/holiznacc0/we-drove-all-night-game-soundtrack/side-quest-to-nowhere/",
+   "credit": "HoliznaCC0 - Side Quest to Nowhere (CC0 1.0) via Free Music Archive"
+  },
+  {
+   "id": "9c4a70a1",
+   "file": "fma-holiznacc0-we-drove-all-night-game-soundtrack_soft-reset.opus",
+   "title": "Soft Reset",
+   "artist": "HoliznaCC0",
+   "duration_sec": 186,
+   "art": "art/fma-holiznacc0-we-drove-all-night-game-soundtrack_soft-reset.jpg",
+   "url": "https://freemusicarchive.org/music/holiznacc0/we-drove-all-night-game-soundtrack/soft-reset/",
+   "credit": "HoliznaCC0 - Soft Reset (CC0 1.0) via Free Music Archive"
+  },
+  {
+   "id": "bb9b2359",
+   "file": "fma-holiznacc0-we-drove-all-night-game-soundtrack_still-waiting-player-2.opus",
+   "title": "Still Waiting.. Player 2",
+   "artist": "HoliznaCC0",
+   "duration_sec": 182,
+   "art": "art/fma-holiznacc0-we-drove-all-night-game-soundtrack_still-waiting-player-2.jpg",
+   "url": "https://freemusicarchive.org/music/holiznacc0/we-drove-all-night-game-soundtrack/still-waiting-player-2/",
+   "credit": "HoliznaCC0 - Still Waiting.. Player 2 (CC0 1.0) via Free Music Archive"
+  },
+  {
+   "id": "738a6151",
+   "file": "fma-holiznacc0-we-drove-all-night-game-soundtrack_we-drove-all-night.opus",
+   "title": "We Drove All Night",
+   "artist": "HoliznaCC0",
+   "duration_sec": 158,
+   "art": "art/fma-holiznacc0-we-drove-all-night-game-soundtrack_we-drove-all-night.jpg",
+   "url": "https://freemusicarchive.org/music/holiznacc0/we-drove-all-night-game-soundtrack/we-drove-all-night/",
+   "credit": "HoliznaCC0 - We Drove All Night (CC0 1.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-holiznacc0-we-drove-all-night-game-soundtrack.jpg"
+}

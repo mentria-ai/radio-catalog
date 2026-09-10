@@ -1,0 +1,72 @@
+{
+ "id": "fma-nature-connection-fruit-roots-and-side-thoughts",
+ "title": "Fruit, Roots and Side Thoughts",
+ "artist": "Nature Connection",
+ "source": "fma",
+ "license": "CC BY 4.0",
+ "mood": "downtempo",
+ "energy": 0.5,
+ "tracks": [
+  {
+   "id": "823ed28a",
+   "file": "fma-nature-connection-fruit-roots-and-side-thoughts_crooked.opus",
+   "title": "Crooked",
+   "artist": "Nature Connection",
+   "duration_sec": 220,
+   "art": "art/fma-nature-connection-fruit-roots-and-side-thoughts_crooked.jpg",
+   "url": "https://freemusicarchive.org/music/nature-connection/fruit-roots-and-side-thoughts/crooked/",
+   "credit": "Nature Connection - Crooked (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "c6f89750",
+   "file": "fma-nature-connection-fruit-roots-and-side-thoughts_it-was-ireland.opus",
+   "title": "It Was Ireland",
+   "artist": "Nature Connection",
+   "duration_sec": 340,
+   "art": "art/fma-nature-connection-fruit-roots-and-side-thoughts_it-was-ireland.jpg",
+   "url": "https://freemusicarchive.org/music/nature-connection/fruit-roots-and-side-thoughts/it-was-ireland/",
+   "credit": "Nature Connection - It Was Ireland (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "07958207",
+   "file": "fma-nature-connection-fruit-roots-and-side-thoughts_lugged.opus",
+   "title": "Lugged",
+   "artist": "Nature Connection",
+   "duration_sec": 216,
+   "art": "art/fma-nature-connection-fruit-roots-and-side-thoughts_lugged.jpg",
+   "url": "https://freemusicarchive.org/music/nature-connection/fruit-roots-and-side-thoughts/lugged/",
+   "credit": "Nature Connection - Lugged (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "9a72e17a",
+   "file": "fma-nature-connection-fruit-roots-and-side-thoughts_perupee.opus",
+   "title": "Perupee",
+   "artist": "Nature Connection",
+   "duration_sec": 456,
+   "art": "art/fma-nature-connection-fruit-roots-and-side-thoughts_perupee.jpg",
+   "url": "https://freemusicarchive.org/music/nature-connection/fruit-roots-and-side-thoughts/perupee/",
+   "credit": "Nature Connection - Perupee (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "ba7bee7c",
+   "file": "fma-nature-connection-fruit-roots-and-side-thoughts_seriously.opus",
+   "title": "Seriously",
+   "artist": "Nature Connection",
+   "duration_sec": 252,
+   "art": "art/fma-nature-connection-fruit-roots-and-side-thoughts_seriously.jpg",
+   "url": "https://freemusicarchive.org/music/nature-connection/fruit-roots-and-side-thoughts/seriously/",
+   "credit": "Nature Connection - Seriously (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "3e1f4aff",
+   "file": "fma-nature-connection-fruit-roots-and-side-thoughts_tacos.opus",
+   "title": "Tacos",
+   "artist": "Nature Connection",
+   "duration_sec": 188,
+   "art": "art/fma-nature-connection-fruit-roots-and-side-thoughts_tacos.jpg",
+   "url": "https://freemusicarchive.org/music/nature-connection/fruit-roots-and-side-thoughts/tacos/",
+   "credit": "Nature Connection - Tacos (CC BY 4.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-nature-connection-fruit-roots-and-side-thoughts.jpg"
+}

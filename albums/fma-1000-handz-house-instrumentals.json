@@ -1,0 +1,72 @@
+{
+ "id": "fma-1000-handz-house-instrumentals",
+ "title": "House Instrumentals",
+ "artist": "1000 Handz",
+ "source": "fma",
+ "license": "CC BY 4.0",
+ "mood": "electronic",
+ "energy": 0.75,
+ "tracks": [
+  {
+   "id": "7a27338b",
+   "file": "fma-1000-handz-house-instrumentals_altitude.opus",
+   "title": "Altitude",
+   "artist": "1000 Handz",
+   "duration_sec": 187,
+   "art": "art/fma-1000-handz-house-instrumentals.jpg",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-dancehouse-instrumentals/altitude-1/",
+   "credit": "1000 Handz - Altitude (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "90e16508",
+   "file": "fma-1000-handz-house-instrumentals_basement-jaxx.opus",
+   "title": "Basement Jaxx",
+   "artist": "1000 Handz",
+   "duration_sec": 99,
+   "art": "art/fma-1000-handz-house-instrumentals.jpg",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-dancehouse-instrumentals/basement-jaxx/",
+   "credit": "1000 Handz - Basement Jaxx (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "7acfda9a",
+   "file": "fma-1000-handz-house-instrumentals_divine.opus",
+   "title": "Divine",
+   "artist": "1000 Handz",
+   "duration_sec": 233,
+   "art": "art/fma-1000-handz-house-instrumentals.jpg",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-dancehouse-instrumentals/divine/",
+   "credit": "1000 Handz - Divine (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "7bbf5d46",
+   "file": "fma-1000-handz-house-instrumentals_in-search-of-sunrise.opus",
+   "title": "In Search Of Sunrise",
+   "artist": "1000 Handz",
+   "duration_sec": 162,
+   "art": "art/fma-1000-handz-house-instrumentals.jpg",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-dancehouse-instrumentals/in-search-of-sunrise/",
+   "credit": "1000 Handz - In Search Of Sunrise (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "fd749230",
+   "file": "fma-1000-handz-house-instrumentals_mother-soil.opus",
+   "title": "Mother Soil",
+   "artist": "1000 Handz",
+   "duration_sec": 253,
+   "art": "art/fma-1000-handz-house-instrumentals.jpg",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-dancehouse-instrumentals/mother-soil/",
+   "credit": "1000 Handz - Mother Soil (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "984cbf9c",
+   "file": "fma-1000-handz-house-instrumentals_princess-of-wales.opus",
+   "title": "Princess Of Wales",
+   "artist": "1000 Handz",
+   "duration_sec": 180,
+   "art": "art/fma-1000-handz-house-instrumentals.jpg",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-dancehouse-instrumentals/princess-of-wales/",
+   "credit": "1000 Handz - Princess Of Wales (CC BY 4.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-1000-handz-house-instrumentals.jpg"
+}

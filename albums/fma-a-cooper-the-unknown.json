@@ -1,0 +1,72 @@
+{
+ "id": "fma-a-cooper-the-unknown",
+ "title": "The Unknown",
+ "artist": "A. Cooper",
+ "source": "fma",
+ "license": "CC BY 4.0",
+ "mood": "chiptune",
+ "energy": 0.8,
+ "tracks": [
+  {
+   "id": "995d8963",
+   "file": "fma-a-cooper-the-unknown_fifth-track.opus",
+   "title": "Fifth Track",
+   "artist": "A. Cooper",
+   "duration_sec": 276,
+   "art": "art/fma-a-cooper-the-unknown.jpg",
+   "url": "https://freemusicarchive.org/music/a-cooper/the-unknown/fifth-track/",
+   "credit": "A. Cooper - Fifth Track (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "786aa610",
+   "file": "fma-a-cooper-the-unknown_first-track.opus",
+   "title": "First Track",
+   "artist": "A. Cooper",
+   "duration_sec": 239,
+   "art": "art/fma-a-cooper-the-unknown.jpg",
+   "url": "https://freemusicarchive.org/music/a-cooper/the-unknown/first-track/",
+   "credit": "A. Cooper - First Track (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "9a4203f8",
+   "file": "fma-a-cooper-the-unknown_fourth-track.opus",
+   "title": "Fourth Track",
+   "artist": "A. Cooper",
+   "duration_sec": 220,
+   "art": "art/fma-a-cooper-the-unknown.jpg",
+   "url": "https://freemusicarchive.org/music/a-cooper/the-unknown/fourth-track/",
+   "credit": "A. Cooper - Fourth Track (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "5fda3852",
+   "file": "fma-a-cooper-the-unknown_second-track.opus",
+   "title": "Second Track",
+   "artist": "A. Cooper",
+   "duration_sec": 202,
+   "art": "art/fma-a-cooper-the-unknown.jpg",
+   "url": "https://freemusicarchive.org/music/a-cooper/the-unknown/second-track/",
+   "credit": "A. Cooper - Second Track (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "65100c17",
+   "file": "fma-a-cooper-the-unknown_sixth-track.opus",
+   "title": "Sixth Track",
+   "artist": "A. Cooper",
+   "duration_sec": 240,
+   "art": "art/fma-a-cooper-the-unknown.jpg",
+   "url": "https://freemusicarchive.org/music/a-cooper/the-unknown/sixth-track/",
+   "credit": "A. Cooper - Sixth Track (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "251d689b",
+   "file": "fma-a-cooper-the-unknown_third-track.opus",
+   "title": "Third Track",
+   "artist": "A. Cooper",
+   "duration_sec": 268,
+   "art": "art/fma-a-cooper-the-unknown.jpg",
+   "url": "https://freemusicarchive.org/music/a-cooper/the-unknown/third-track/",
+   "credit": "A. Cooper - Third Track (CC BY 4.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-a-cooper-the-unknown.jpg"
+}

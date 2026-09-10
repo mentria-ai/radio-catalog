@@ -1,0 +1,72 @@
+{
+ "id": "fma-nihilore-it-is-still-happening-it-should-not-be-",
+ "title": "It Is Still Happening, It Should Not Be Happening",
+ "artist": "Nihilore",
+ "source": "fma",
+ "license": "CC BY 4.0",
+ "mood": "downtempo",
+ "energy": 0.5,
+ "tracks": [
+  {
+   "id": "4614633c",
+   "file": "fma-nihilore-it-is-still-happening-it-should-not-be-_brocken-spectre.opus",
+   "title": "Brocken Spectre",
+   "artist": "Nihilore",
+   "duration_sec": 287,
+   "art": "art/fma-nihilore-it-is-still-happening-it-should-not-be-_brocken-spectre.jpg",
+   "url": "https://freemusicarchive.org/music/Nihilore/it-is-still-happening-it-should-not-be-happening/brocken-spectre/",
+   "credit": "Nihilore - Brocken Spectre (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "f0f5f2a8",
+   "file": "fma-nihilore-it-is-still-happening-it-should-not-be-_climbers-in-the-dark.opus",
+   "title": "Climbers In The Dark",
+   "artist": "Nihilore",
+   "duration_sec": 540,
+   "art": "art/fma-nihilore-it-is-still-happening-it-should-not-be-_climbers-in-the-dark.jpg",
+   "url": "https://freemusicarchive.org/music/Nihilore/it-is-still-happening-it-should-not-be-happening/climbers-in-the-dark/",
+   "credit": "Nihilore - Climbers In The Dark (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "d79e30db",
+   "file": "fma-nihilore-it-is-still-happening-it-should-not-be-_don-t-give-in-to-despair.opus",
+   "title": "Don't Give In To Despair",
+   "artist": "Nihilore",
+   "duration_sec": 481,
+   "art": "art/fma-nihilore-it-is-still-happening-it-should-not-be-_don-t-give-in-to-despair.jpg",
+   "url": "https://freemusicarchive.org/music/Nihilore/it-is-still-happening-it-should-not-be-happening/dont-give-in-to-despair/",
+   "credit": "Nihilore - Don't Give In To Despair (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "3bd98f33",
+   "file": "fma-nihilore-it-is-still-happening-it-should-not-be-_fuck-voluntary-compliance-transgress.opus",
+   "title": "Fuck Voluntary Compliance, Transgress!",
+   "artist": "Nihilore",
+   "duration_sec": 554,
+   "art": "art/fma-nihilore-it-is-still-happening-it-should-not-be-_fuck-voluntary-compliance-transgress.jpg",
+   "url": "https://freemusicarchive.org/music/Nihilore/it-is-still-happening-it-should-not-be-happening/fuck-voluntary-compliance-transgress/",
+   "credit": "Nihilore - Fuck Voluntary Compliance, Transgress! (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "0e84fd6a",
+   "file": "fma-nihilore-it-is-still-happening-it-should-not-be-_something-beautiful-is-going-to-happen.opus",
+   "title": "Something Beautiful Is Going To Happen",
+   "artist": "Nihilore",
+   "duration_sec": 409,
+   "art": "art/fma-nihilore-it-is-still-happening-it-should-not-be-_something-beautiful-is-going-to-happen.jpg",
+   "url": "https://freemusicarchive.org/music/Nihilore/it-is-still-happening-it-should-not-be-happening/something-beautiful-is-going-to-happen/",
+   "credit": "Nihilore - Something Beautiful Is Going To Happen (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "5440877e",
+   "file": "fma-nihilore-it-is-still-happening-it-should-not-be-_violence.opus",
+   "title": "Violence",
+   "artist": "Nihilore",
+   "duration_sec": 507,
+   "art": "art/fma-nihilore-it-is-still-happening-it-should-not-be-_violence.jpg",
+   "url": "https://freemusicarchive.org/music/Nihilore/it-is-still-happening-it-should-not-be-happening/violence-1/",
+   "credit": "Nihilore - Violence (CC BY 4.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-nihilore-it-is-still-happening-it-should-not-be-.jpg"
+}

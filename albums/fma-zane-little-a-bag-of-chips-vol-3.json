@@ -1,0 +1,72 @@
+{
+ "id": "fma-zane-little-a-bag-of-chips-vol-3",
+ "title": "A Bag of Chips [Vol.3]",
+ "artist": "Zane Little",
+ "source": "fma",
+ "license": "CC0 1.0",
+ "mood": "chiptune",
+ "energy": 0.8,
+ "tracks": [
+  {
+   "id": "64612c18",
+   "file": "fma-zane-little-a-bag-of-chips-vol-3_chow.opus",
+   "title": "Chow",
+   "artist": "Zane Little",
+   "duration_sec": 110,
+   "art": "art/fma-zane-little-a-bag-of-chips-vol-3.jpg",
+   "url": "https://freemusicarchive.org/music/zane-little/a-bag-of-chips-vol3/chow/",
+   "credit": "Zane Little - Chow (CC0 1.0) via Free Music Archive"
+  },
+  {
+   "id": "1d49fa76",
+   "file": "fma-zane-little-a-bag-of-chips-vol-3_jelly.opus",
+   "title": "Jelly",
+   "artist": "Zane Little",
+   "duration_sec": 76,
+   "art": "art/fma-zane-little-a-bag-of-chips-vol-3.jpg",
+   "url": "https://freemusicarchive.org/music/zane-little/a-bag-of-chips-vol3/jelly-1/",
+   "credit": "Zane Little - Jelly (CC0 1.0) via Free Music Archive"
+  },
+  {
+   "id": "543cd288",
+   "file": "fma-zane-little-a-bag-of-chips-vol-3_lonely.opus",
+   "title": "Lonely",
+   "artist": "Zane Little",
+   "duration_sec": 144,
+   "art": "art/fma-zane-little-a-bag-of-chips-vol-3.jpg",
+   "url": "https://freemusicarchive.org/music/zane-little/a-bag-of-chips-vol3/lonely-4/",
+   "credit": "Zane Little - Lonely (CC0 1.0) via Free Music Archive"
+  },
+  {
+   "id": "4805c6a5",
+   "file": "fma-zane-little-a-bag-of-chips-vol-3_mall.opus",
+   "title": "Mall",
+   "artist": "Zane Little",
+   "duration_sec": 80,
+   "art": "art/fma-zane-little-a-bag-of-chips-vol-3.jpg",
+   "url": "https://freemusicarchive.org/music/zane-little/a-bag-of-chips-vol3/mall/",
+   "credit": "Zane Little - Mall (CC0 1.0) via Free Music Archive"
+  },
+  {
+   "id": "dcc2fe9a",
+   "file": "fma-zane-little-a-bag-of-chips-vol-3_smash.opus",
+   "title": "Smash",
+   "artist": "Zane Little",
+   "duration_sec": 169,
+   "art": "art/fma-zane-little-a-bag-of-chips-vol-3.jpg",
+   "url": "https://freemusicarchive.org/music/zane-little/a-bag-of-chips-vol3/smash/",
+   "credit": "Zane Little - Smash (CC0 1.0) via Free Music Archive"
+  },
+  {
+   "id": "d836401d",
+   "file": "fma-zane-little-a-bag-of-chips-vol-3_take.opus",
+   "title": "Take",
+   "artist": "Zane Little",
+   "duration_sec": 182,
+   "art": "art/fma-zane-little-a-bag-of-chips-vol-3.jpg",
+   "url": "https://freemusicarchive.org/music/zane-little/a-bag-of-chips-vol3/take/",
+   "credit": "Zane Little - Take (CC0 1.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-zane-little-a-bag-of-chips-vol-3.jpg"
+}

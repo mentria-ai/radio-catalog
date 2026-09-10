@@ -1,0 +1,72 @@
+{
+ "id": "fma-tommaso-croce-k-o-em-c",
+ "title": "K:O=EM:C",
+ "artist": "Tommaso Croce",
+ "source": "fma",
+ "license": "CC BY 4.0",
+ "mood": "techno",
+ "energy": 0.85,
+ "tracks": [
+  {
+   "id": "1c523a27",
+   "file": "fma-tommaso-croce-k-o-em-c_ferraghost.opus",
+   "title": "ferraghost",
+   "artist": "Tommaso Croce",
+   "duration_sec": 341,
+   "art": "art/fma-tommaso-croce-k-o-em-c.jpg",
+   "url": "https://freemusicarchive.org/music/Dilating_Times/koemc/ferraghost/",
+   "credit": "Tommaso Croce - ferraghost (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "d5b12c71",
+   "file": "fma-tommaso-croce-k-o-em-c_go-to-sleep.opus",
+   "title": "Go To Sleep",
+   "artist": "Tommaso Croce",
+   "duration_sec": 938,
+   "art": "art/fma-tommaso-croce-k-o-em-c.jpg",
+   "url": "https://freemusicarchive.org/music/Dilating_Times/koemc/go-to-sleep-2/",
+   "credit": "Tommaso Croce - Go To Sleep (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "a44fbd28",
+   "file": "fma-tommaso-croce-k-o-em-c_isola-bella.opus",
+   "title": "Isola Bella",
+   "artist": "Tommaso Croce",
+   "duration_sec": 1312,
+   "art": "art/fma-tommaso-croce-k-o-em-c.jpg",
+   "url": "https://freemusicarchive.org/music/Dilating_Times/koemc/isola-bella-1/",
+   "credit": "Tommaso Croce - Isola Bella (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "13fd1392",
+   "file": "fma-tommaso-croce-k-o-em-c_k-o-em-c2.opus",
+   "title": "K:O=EM:C2",
+   "artist": "Tommaso Croce",
+   "duration_sec": 268,
+   "art": "art/fma-tommaso-croce-k-o-em-c.jpg",
+   "url": "https://freemusicarchive.org/music/Dilating_Times/koemc/koemc2/",
+   "credit": "Tommaso Croce - K:O=EM:C2 (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "30604f30",
+   "file": "fma-tommaso-croce-k-o-em-c_untitled-3.opus",
+   "title": "untitled #3",
+   "artist": "Tommaso Croce",
+   "duration_sec": 253,
+   "art": "art/fma-tommaso-croce-k-o-em-c.jpg",
+   "url": "https://freemusicarchive.org/music/Dilating_Times/koemc/untitled-3-2/",
+   "credit": "Tommaso Croce - untitled #3 (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "7b683d10",
+   "file": "fma-tommaso-croce-k-o-em-c_untitled-4.opus",
+   "title": "untitled #4",
+   "artist": "Tommaso Croce",
+   "duration_sec": 324,
+   "art": "art/fma-tommaso-croce-k-o-em-c.jpg",
+   "url": "https://freemusicarchive.org/music/Dilating_Times/koemc/untitled-4-1/",
+   "credit": "Tommaso Croce - untitled #4 (CC BY 4.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-tommaso-croce-k-o-em-c.jpg"
+}

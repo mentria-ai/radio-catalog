@@ -1,0 +1,62 @@
+{
+ "id": "fma-holiznacc0-ruby-chiptunes",
+ "title": "Ruby - Chiptunes",
+ "artist": "HoliznaCC0",
+ "source": "fma",
+ "license": "CC0 1.0",
+ "mood": "chiptune",
+ "energy": 0.8,
+ "tracks": [
+  {
+   "id": "e9de867d",
+   "file": "fma-holiznacc0-ruby-chiptunes_ruby-1.opus",
+   "title": "Ruby 1",
+   "artist": "HoliznaCC0",
+   "duration_sec": 128,
+   "art": "art/fma-holiznacc0-ruby-chiptunes_ruby-1.jpg",
+   "url": "https://freemusicarchive.org/music/holiznacc0/ruby-chiptunes/ruby-1/",
+   "credit": "HoliznaCC0 - Ruby 1 (CC0 1.0) via Free Music Archive"
+  },
+  {
+   "id": "c6f479d9",
+   "file": "fma-holiznacc0-ruby-chiptunes_ruby-2.opus",
+   "title": "Ruby 2",
+   "artist": "HoliznaCC0",
+   "duration_sec": 166,
+   "art": "art/fma-holiznacc0-ruby-chiptunes_ruby-2.jpg",
+   "url": "https://freemusicarchive.org/music/holiznacc0/ruby-chiptunes/ruby-2/",
+   "credit": "HoliznaCC0 - Ruby 2 (CC0 1.0) via Free Music Archive"
+  },
+  {
+   "id": "3a3b26a6",
+   "file": "fma-holiznacc0-ruby-chiptunes_ruby-3.opus",
+   "title": "Ruby 3",
+   "artist": "HoliznaCC0",
+   "duration_sec": 120,
+   "art": "art/fma-holiznacc0-ruby-chiptunes_ruby-3.jpg",
+   "url": "https://freemusicarchive.org/music/holiznacc0/ruby-chiptunes/ruby-3/",
+   "credit": "HoliznaCC0 - Ruby 3 (CC0 1.0) via Free Music Archive"
+  },
+  {
+   "id": "6bfed876",
+   "file": "fma-holiznacc0-ruby-chiptunes_ruby-4.opus",
+   "title": "Ruby 4",
+   "artist": "HoliznaCC0",
+   "duration_sec": 158,
+   "art": "art/fma-holiznacc0-ruby-chiptunes_ruby-4.jpg",
+   "url": "https://freemusicarchive.org/music/holiznacc0/ruby-chiptunes/ruby-4/",
+   "credit": "HoliznaCC0 - Ruby 4 (CC0 1.0) via Free Music Archive"
+  },
+  {
+   "id": "60464564",
+   "file": "fma-holiznacc0-ruby-chiptunes_ruby-5.opus",
+   "title": "Ruby 5",
+   "artist": "HoliznaCC0",
+   "duration_sec": 149,
+   "art": "art/fma-holiznacc0-ruby-chiptunes_ruby-5.jpg",
+   "url": "https://freemusicarchive.org/music/holiznacc0/ruby-chiptunes/ruby-5/",
+   "credit": "HoliznaCC0 - Ruby 5 (CC0 1.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-holiznacc0-ruby-chiptunes.jpg"
+}

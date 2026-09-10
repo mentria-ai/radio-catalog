@@ -1,0 +1,72 @@
+{
+ "id": "fma-stroax-the-red-spell",
+ "title": "The Red Spell",
+ "artist": "Stroax",
+ "source": "fma",
+ "license": "CC BY 4.0",
+ "mood": "electronic",
+ "energy": 0.75,
+ "tracks": [
+  {
+   "id": "12ed6047",
+   "file": "fma-stroax-the-red-spell_battle-of-fear.opus",
+   "title": "Battle of Fear",
+   "artist": "Stroax",
+   "duration_sec": 579,
+   "art": "art/fma-stroax-the-red-spell_battle-of-fear.jpg",
+   "url": "https://freemusicarchive.org/music/stroax/the-red-spell/battle-of-fear/",
+   "credit": "Stroax - Battle of Fear (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "b9034b1e",
+   "file": "fma-stroax-the-red-spell_possession-ritual.opus",
+   "title": "Possession Ritual",
+   "artist": "Stroax",
+   "duration_sec": 589,
+   "art": "art/fma-stroax-the-red-spell_possession-ritual.jpg",
+   "url": "https://freemusicarchive.org/music/stroax/the-red-spell/possession-ritual/",
+   "credit": "Stroax - Possession Ritual (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "5aaee143",
+   "file": "fma-stroax-the-red-spell_psychic-blight.opus",
+   "title": "Psychic Blight",
+   "artist": "Stroax",
+   "duration_sec": 561,
+   "art": "art/fma-stroax-the-red-spell_psychic-blight.jpg",
+   "url": "https://freemusicarchive.org/music/stroax/the-red-spell/psychic-blight/",
+   "credit": "Stroax - Psychic Blight (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "ea5d4490",
+   "file": "fma-stroax-the-red-spell_the-burning-dimension.opus",
+   "title": "The Burning Dimension",
+   "artist": "Stroax",
+   "duration_sec": 574,
+   "art": "art/fma-stroax-the-red-spell_the-burning-dimension.jpg",
+   "url": "https://freemusicarchive.org/music/stroax/the-red-spell/the-burning-dimension/",
+   "credit": "Stroax - The Burning Dimension (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "4ca48bff",
+   "file": "fma-stroax-the-red-spell_the-red-spell.opus",
+   "title": "The Red Spell",
+   "artist": "Stroax",
+   "duration_sec": 561,
+   "art": "art/fma-stroax-the-red-spell_the-red-spell.jpg",
+   "url": "https://freemusicarchive.org/music/stroax/the-red-spell/the-red-spell/",
+   "credit": "Stroax - The Red Spell (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "4ec1e17a",
+   "file": "fma-stroax-the-red-spell_zombies-dance.opus",
+   "title": "Zombies Dance",
+   "artist": "Stroax",
+   "duration_sec": 650,
+   "art": "art/fma-stroax-the-red-spell_zombies-dance.jpg",
+   "url": "https://freemusicarchive.org/music/stroax/the-red-spell/zombies-dance/",
+   "credit": "Stroax - Zombies Dance (CC BY 4.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-stroax-the-red-spell.jpg"
+}

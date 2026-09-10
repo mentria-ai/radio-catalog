@@ -1,0 +1,72 @@
+{
+ "id": "fma-colorcast-laptop-music",
+ "title": "laptop music",
+ "artist": "Colorcast",
+ "source": "fma",
+ "license": "CC BY 4.0",
+ "mood": "techno",
+ "energy": 0.85,
+ "tracks": [
+  {
+   "id": "5cbe6900",
+   "file": "fma-colorcast-laptop-music_a-desert-filled-with-snow.opus",
+   "title": "A desert filled with snow",
+   "artist": "Colorcast",
+   "duration_sec": 180,
+   "art": "art/fma-colorcast-laptop-music.jpg",
+   "url": "https://freemusicarchive.org/music/colorcast/laptop-music/a-desert-filled-with-snow/",
+   "credit": "Colorcast - A desert filled with snow (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "7b6360a2",
+   "file": "fma-colorcast-laptop-music_coastal-paradox.opus",
+   "title": "Coastal Paradox",
+   "artist": "Colorcast",
+   "duration_sec": 209,
+   "art": "art/fma-colorcast-laptop-music.jpg",
+   "url": "https://freemusicarchive.org/music/colorcast/laptop-music/coastal-paradox/",
+   "credit": "Colorcast - Coastal Paradox (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "aeffc9cf",
+   "file": "fma-colorcast-laptop-music_gut-crusher.opus",
+   "title": "GUT CRUSHER",
+   "artist": "Colorcast",
+   "duration_sec": 152,
+   "art": "art/fma-colorcast-laptop-music.jpg",
+   "url": "https://freemusicarchive.org/music/colorcast/laptop-music/gut-crusher/",
+   "credit": "Colorcast - GUT CRUSHER (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "5d18f6ef",
+   "file": "fma-colorcast-laptop-music_how-to-do-impossible-things.opus",
+   "title": "How To Do Impossible Things",
+   "artist": "Colorcast",
+   "duration_sec": 193,
+   "art": "art/fma-colorcast-laptop-music.jpg",
+   "url": "https://freemusicarchive.org/music/colorcast/laptop-music/how-to-do-impossible-things/",
+   "credit": "Colorcast - How To Do Impossible Things (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "25b3f0fe",
+   "file": "fma-colorcast-laptop-music_stadius.opus",
+   "title": "Stadius",
+   "artist": "Colorcast",
+   "duration_sec": 208,
+   "art": "art/fma-colorcast-laptop-music.jpg",
+   "url": "https://freemusicarchive.org/music/colorcast/laptop-music/stadius/",
+   "credit": "Colorcast - Stadius (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "767c1396",
+   "file": "fma-colorcast-laptop-music_track-one.opus",
+   "title": "Track one",
+   "artist": "Colorcast",
+   "duration_sec": 252,
+   "art": "art/fma-colorcast-laptop-music.jpg",
+   "url": "https://freemusicarchive.org/music/colorcast/laptop-music/track-one/",
+   "credit": "Colorcast - Track one (CC BY 4.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-colorcast-laptop-music.jpg"
+}

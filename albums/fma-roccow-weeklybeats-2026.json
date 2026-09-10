@@ -1,0 +1,72 @@
+{
+ "id": "fma-roccow-weeklybeats-2026",
+ "title": "Weeklybeats 2026",
+ "artist": "RoccoW",
+ "source": "fma",
+ "license": "CC BY 4.0",
+ "mood": "chiptune",
+ "energy": 0.8,
+ "tracks": [
+  {
+   "id": "7a4b4f8d",
+   "file": "fma-roccow-weeklybeats-2026_chipper-choices.opus",
+   "title": "Chipper Choices",
+   "artist": "RoccoW",
+   "duration_sec": 138,
+   "art": "art/fma-roccow-weeklybeats-2026.jpg",
+   "url": "https://freemusicarchive.org/music/RoccoW/weeklybeats-2026/chipper-choices/",
+   "credit": "RoccoW - Chipper Choices (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "1d88d3fa",
+   "file": "fma-roccow-weeklybeats-2026_sun-rising.opus",
+   "title": "Sun Rising",
+   "artist": "RoccoW",
+   "duration_sec": 114,
+   "art": "art/fma-roccow-weeklybeats-2026.jpg",
+   "url": "https://freemusicarchive.org/music/RoccoW/weeklybeats-2026/sun-rising/",
+   "credit": "RoccoW - Sun Rising (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "c7d0f968",
+   "file": "fma-roccow-weeklybeats-2026_the-working-machine.opus",
+   "title": "The Working Machine",
+   "artist": "RoccoW",
+   "duration_sec": 128,
+   "art": "art/fma-roccow-weeklybeats-2026.jpg",
+   "url": "https://freemusicarchive.org/music/RoccoW/weeklybeats-2026/the-working-machine/",
+   "credit": "RoccoW - The Working Machine (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "c999cb1e",
+   "file": "fma-roccow-weeklybeats-2026_we-got-a-vibe.opus",
+   "title": "We Got A Vibe",
+   "artist": "RoccoW",
+   "duration_sec": 189,
+   "art": "art/fma-roccow-weeklybeats-2026.jpg",
+   "url": "https://freemusicarchive.org/music/RoccoW/weeklybeats-2026/we-got-a-vibe/",
+   "credit": "RoccoW - We Got A Vibe (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "ad50716a",
+   "file": "fma-roccow-weeklybeats-2026_weak-five-feat-ctrl-del.opus",
+   "title": "Weak Five (feat. CTRL DEL)",
+   "artist": "RoccoW",
+   "duration_sec": 184,
+   "art": "art/fma-roccow-weeklybeats-2026.jpg",
+   "url": "https://freemusicarchive.org/music/RoccoW/weeklybeats-2026/weak-five-feat-ctrl-del/",
+   "credit": "RoccoW - Weak Five (feat. CTRL DEL) (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "9d510e2e",
+   "file": "fma-roccow-weeklybeats-2026_when-the-leaves-leaf.opus",
+   "title": "When the Leaves Leaf",
+   "artist": "RoccoW",
+   "duration_sec": 245,
+   "art": "art/fma-roccow-weeklybeats-2026.jpg",
+   "url": "https://freemusicarchive.org/music/RoccoW/weeklybeats-2026/when-the-leaves-leaf/",
+   "credit": "RoccoW - When the Leaves Leaf (CC BY 4.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-roccow-weeklybeats-2026.jpg"
+}

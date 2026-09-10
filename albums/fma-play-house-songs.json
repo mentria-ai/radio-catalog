@@ -1,0 +1,72 @@
+{
+ "id": "fma-play-house-songs",
+ "title": "Songs",
+ "artist": "Play House",
+ "source": "fma",
+ "license": "CC0 1.0",
+ "mood": "house",
+ "energy": 0.8,
+ "tracks": [
+  {
+   "id": "ea1bca84",
+   "file": "fma-play-house-songs_dj.opus",
+   "title": "Dj",
+   "artist": "Play House",
+   "duration_sec": 190,
+   "art": "art/fma-play-house-songs_dj.jpg",
+   "url": "https://freemusicarchive.org/music/play-house/songs-1/dj/",
+   "credit": "Play House - Dj (CC0 1.0) via Free Music Archive"
+  },
+  {
+   "id": "00a17204",
+   "file": "fma-play-house-songs_for-boys.opus",
+   "title": "For Boys",
+   "artist": "Play House",
+   "duration_sec": 188,
+   "art": "art/fma-play-house-songs_for-boys.jpg",
+   "url": "https://freemusicarchive.org/music/play-house/songs-1/for-boys/",
+   "credit": "Play House - For Boys (CC0 1.0) via Free Music Archive"
+  },
+  {
+   "id": "ff55a3a3",
+   "file": "fma-play-house-songs_for-girls.opus",
+   "title": "For Girls",
+   "artist": "Play House",
+   "duration_sec": 188,
+   "art": "art/fma-play-house-songs_for-girls.jpg",
+   "url": "https://freemusicarchive.org/music/play-house/songs-1/for-girls/",
+   "credit": "Play House - For Girls (CC0 1.0) via Free Music Archive"
+  },
+  {
+   "id": "8be11e5f",
+   "file": "fma-play-house-songs_play-house.opus",
+   "title": "Play House",
+   "artist": "Play House",
+   "duration_sec": 73,
+   "art": "art/fma-play-house-songs_play-house.jpg",
+   "url": "https://freemusicarchive.org/music/play-house/songs-1/play-house/",
+   "credit": "Play House - Play House (CC0 1.0) via Free Music Archive"
+  },
+  {
+   "id": "185b72ae",
+   "file": "fma-play-house-songs_song.opus",
+   "title": "Song",
+   "artist": "Play House",
+   "duration_sec": 219,
+   "art": "art/fma-play-house-songs_song.jpg",
+   "url": "https://freemusicarchive.org/music/play-house/songs-1/song/",
+   "credit": "Play House - Song (CC0 1.0) via Free Music Archive"
+  },
+  {
+   "id": "41d48ee3",
+   "file": "fma-play-house-songs_tent.opus",
+   "title": "Tent",
+   "artist": "Play House",
+   "duration_sec": 192,
+   "art": "art/fma-play-house-songs_tent.jpg",
+   "url": "https://freemusicarchive.org/music/play-house/songs-1/tent-1/",
+   "credit": "Play House - Tent (CC0 1.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-play-house-songs.jpg"
+}

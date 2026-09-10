@@ -1,0 +1,52 @@
+{
+ "id": "fma-tommaso-croce-k-o-live-in-piacenza",
+ "title": "K.O. Live in Piacenza",
+ "artist": "Tommaso Croce",
+ "source": "fma",
+ "license": "CC BY 4.0",
+ "mood": "techno",
+ "energy": 0.85,
+ "tracks": [
+  {
+   "id": "570ea9f7",
+   "file": "fma-tommaso-croce-k-o-live-in-piacenza_grounded-teeth.opus",
+   "title": "Grounded Teeth",
+   "artist": "Tommaso Croce",
+   "duration_sec": 358,
+   "art": "art/fma-tommaso-croce-k-o-live-in-piacenza.jpg",
+   "url": "https://freemusicarchive.org/music/Dilating_Times/ko-live-in-piacenza/grounded-teeth/",
+   "credit": "Tommaso Croce - Grounded Teeth (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "273bff8a",
+   "file": "fma-tommaso-croce-k-o-live-in-piacenza_night-in-eastside-piacenza.opus",
+   "title": "Night In Eastside Piacenza",
+   "artist": "Tommaso Croce",
+   "duration_sec": 699,
+   "art": "art/fma-tommaso-croce-k-o-live-in-piacenza.jpg",
+   "url": "https://freemusicarchive.org/music/Dilating_Times/ko-live-in-piacenza/night-in-eastside-piacenza/",
+   "credit": "Tommaso Croce - Night In Eastside Piacenza (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "34f4835e",
+   "file": "fma-tommaso-croce-k-o-live-in-piacenza_schizoid-baton.opus",
+   "title": "Schizoid Baton",
+   "artist": "Tommaso Croce",
+   "duration_sec": 338,
+   "art": "art/fma-tommaso-croce-k-o-live-in-piacenza.jpg",
+   "url": "https://freemusicarchive.org/music/Dilating_Times/ko-live-in-piacenza/schizoid-baton/",
+   "credit": "Tommaso Croce - Schizoid Baton (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "8a4cca94",
+   "file": "fma-tommaso-croce-k-o-live-in-piacenza_subatomic-bonfire.opus",
+   "title": "Subatomic Bonfire",
+   "artist": "Tommaso Croce",
+   "duration_sec": 192,
+   "art": "art/fma-tommaso-croce-k-o-live-in-piacenza.jpg",
+   "url": "https://freemusicarchive.org/music/Dilating_Times/ko-live-in-piacenza/subatomic-bonfire/",
+   "credit": "Tommaso Croce - Subatomic Bonfire (CC BY 4.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-tommaso-croce-k-o-live-in-piacenza.jpg"
+}

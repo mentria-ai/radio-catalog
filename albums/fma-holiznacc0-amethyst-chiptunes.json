@@ -1,0 +1,62 @@
+{
+ "id": "fma-holiznacc0-amethyst-chiptunes",
+ "title": "Amethyst - Chiptunes!",
+ "artist": "HoliznaCC0",
+ "source": "fma",
+ "license": "CC0 1.0",
+ "mood": "chiptune",
+ "energy": 0.8,
+ "tracks": [
+  {
+   "id": "8db03cde",
+   "file": "fma-holiznacc0-amethyst-chiptunes_amethyst-1.opus",
+   "title": "Amethyst 1",
+   "artist": "HoliznaCC0",
+   "duration_sec": 127,
+   "art": "art/fma-holiznacc0-amethyst-chiptunes_amethyst-1.jpg",
+   "url": "https://freemusicarchive.org/music/holiznacc0/amethyst-chiptunes/amethyst-1/",
+   "credit": "HoliznaCC0 - Amethyst 1 (CC0 1.0) via Free Music Archive"
+  },
+  {
+   "id": "9d1e5682",
+   "file": "fma-holiznacc0-amethyst-chiptunes_amethyst-2.opus",
+   "title": "Amethyst 2",
+   "artist": "HoliznaCC0",
+   "duration_sec": 121,
+   "art": "art/fma-holiznacc0-amethyst-chiptunes_amethyst-2.jpg",
+   "url": "https://freemusicarchive.org/music/holiznacc0/amethyst-chiptunes/amethyst-2/",
+   "credit": "HoliznaCC0 - Amethyst 2 (CC0 1.0) via Free Music Archive"
+  },
+  {
+   "id": "d677b932",
+   "file": "fma-holiznacc0-amethyst-chiptunes_amethyst-3.opus",
+   "title": "Amethyst 3",
+   "artist": "HoliznaCC0",
+   "duration_sec": 155,
+   "art": "art/fma-holiznacc0-amethyst-chiptunes_amethyst-3.jpg",
+   "url": "https://freemusicarchive.org/music/holiznacc0/amethyst-chiptunes/amethyst-3/",
+   "credit": "HoliznaCC0 - Amethyst 3 (CC0 1.0) via Free Music Archive"
+  },
+  {
+   "id": "1b7e13f8",
+   "file": "fma-holiznacc0-amethyst-chiptunes_amethyst-4.opus",
+   "title": "Amethyst 4",
+   "artist": "HoliznaCC0",
+   "duration_sec": 150,
+   "art": "art/fma-holiznacc0-amethyst-chiptunes_amethyst-4.jpg",
+   "url": "https://freemusicarchive.org/music/holiznacc0/amethyst-chiptunes/amethyst-4/",
+   "credit": "HoliznaCC0 - Amethyst 4 (CC0 1.0) via Free Music Archive"
+  },
+  {
+   "id": "48075cdc",
+   "file": "fma-holiznacc0-amethyst-chiptunes_amethyst-5.opus",
+   "title": "Amethyst 5",
+   "artist": "HoliznaCC0",
+   "duration_sec": 208,
+   "art": "art/fma-holiznacc0-amethyst-chiptunes_amethyst-5.jpg",
+   "url": "https://freemusicarchive.org/music/holiznacc0/amethyst-chiptunes/amethyst-5/",
+   "credit": "HoliznaCC0 - Amethyst 5 (CC0 1.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-holiznacc0-amethyst-chiptunes.jpg"
+}

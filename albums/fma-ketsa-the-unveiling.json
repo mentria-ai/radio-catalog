@@ -1,0 +1,72 @@
+{
+ "id": "fma-ketsa-the-unveiling",
+ "title": "The Unveiling",
+ "artist": "Ketsa",
+ "source": "fma",
+ "license": "CC BY 4.0",
+ "mood": "downtempo",
+ "energy": 0.5,
+ "tracks": [
+  {
+   "id": "0b92eceb",
+   "file": "fma-ketsa-the-unveiling_barrel-roll.opus",
+   "title": "Barrel Roll",
+   "artist": "Ketsa",
+   "duration_sec": 186,
+   "art": "art/fma-ketsa-the-unveiling.jpg",
+   "url": "https://freemusicarchive.org/music/Ketsa/the-unveiling/barrel-roll/",
+   "credit": "Ketsa - Barrel Roll (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "d310bbc9",
+   "file": "fma-ketsa-the-unveiling_blanket-skies.opus",
+   "title": "Blanket Skies",
+   "artist": "Ketsa",
+   "duration_sec": 179,
+   "art": "art/fma-ketsa-the-unveiling.jpg",
+   "url": "https://freemusicarchive.org/music/Ketsa/the-unveiling/blanket-skies/",
+   "credit": "Ketsa - Blanket Skies (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "bebf52f4",
+   "file": "fma-ketsa-the-unveiling_bright-dawns.opus",
+   "title": "Bright Dawns",
+   "artist": "Ketsa",
+   "duration_sec": 175,
+   "art": "art/fma-ketsa-the-unveiling.jpg",
+   "url": "https://freemusicarchive.org/music/Ketsa/the-unveiling/bright-dawns/",
+   "credit": "Ketsa - Bright Dawns (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "84806314",
+   "file": "fma-ketsa-the-unveiling_flushed.opus",
+   "title": "Flushed",
+   "artist": "Ketsa",
+   "duration_sec": 187,
+   "art": "art/fma-ketsa-the-unveiling.jpg",
+   "url": "https://freemusicarchive.org/music/Ketsa/the-unveiling/flushed/",
+   "credit": "Ketsa - Flushed (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "e36bd9ad",
+   "file": "fma-ketsa-the-unveiling_nostalgia.opus",
+   "title": "Nostalgia",
+   "artist": "Ketsa",
+   "duration_sec": 197,
+   "art": "art/fma-ketsa-the-unveiling.jpg",
+   "url": "https://freemusicarchive.org/music/Ketsa/the-unveiling/nostalgia-11/",
+   "credit": "Ketsa - Nostalgia (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "da114f6b",
+   "file": "fma-ketsa-the-unveiling_them.opus",
+   "title": "Them",
+   "artist": "Ketsa",
+   "duration_sec": 172,
+   "art": "art/fma-ketsa-the-unveiling.jpg",
+   "url": "https://freemusicarchive.org/music/Ketsa/the-unveiling/them/",
+   "credit": "Ketsa - Them (CC BY 4.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-ketsa-the-unveiling.jpg"
+}

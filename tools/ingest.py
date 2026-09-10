@@ -47,7 +47,7 @@ def main():
         tid = hashlib.sha1((a.album + "/" + f).encode()).hexdigest()[:8]
         base = "%s_%s" % (a.album, slug(title))
         out_audio = os.path.join(tracks_dir, base + ".opus")
-        r = run(["ffmpeg", "-y", "-i", src, "-vn", "-c:a", "libopus", "-b:a", "96k", "-map_metadata", "-1", out_audio])
+        r = run(["ffmpeg", "-y", "-i", src, "-vn", "-c:a", "libopus", "-b:a", "80k", "-map_metadata", "-1", out_audio])
         if r.returncode: sys.exit("ffmpeg failed on " + f + ": " + r.stderr[-300:])
         art = None
         has_pic = any(st.get("codec_type") == "video" for st in info.get("streams", []))

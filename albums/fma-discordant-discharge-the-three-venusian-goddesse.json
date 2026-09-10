@@ -1,0 +1,52 @@
+{
+ "id": "fma-discordant-discharge-the-three-venusian-goddesse",
+ "title": "The Three Venusian Goddesses",
+ "artist": "Discordant Discharge",
+ "source": "fma",
+ "license": "CC BY 4.0",
+ "mood": "techno",
+ "energy": 0.85,
+ "tracks": [
+  {
+   "id": "c6893da8",
+   "file": "fma-discordant-discharge-the-three-venusian-goddesse_al-lat-the-lightbearer.opus",
+   "title": "Al-Lat The Lightbearer",
+   "artist": "Discordant Discharge",
+   "duration_sec": 159,
+   "art": "art/fma-discordant-discharge-the-three-venusian-goddesse_al-lat-the-lightbearer.jpg",
+   "url": "https://freemusicarchive.org/music/discordant-discharge/the-three-venusian-goddesses/al-lat-the-lightbearer/",
+   "credit": "Discordant Discharge - Al-Lat The Lightbearer (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "d6645f42",
+   "file": "fma-discordant-discharge-the-three-venusian-goddesse_al-uzza-the-morning-star.opus",
+   "title": "Al-Uzza The Morning Star",
+   "artist": "Discordant Discharge",
+   "duration_sec": 817,
+   "art": "art/fma-discordant-discharge-the-three-venusian-goddesse_al-uzza-the-morning-star.jpg",
+   "url": "https://freemusicarchive.org/music/discordant-discharge/the-three-venusian-goddesses/al-uzza-the-morning-star/",
+   "credit": "Discordant Discharge - Al-Uzza The Morning Star (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "0150fef8",
+   "file": "fma-discordant-discharge-the-three-venusian-goddesse_manat-the-evening-star.opus",
+   "title": "Manat The Evening Star",
+   "artist": "Discordant Discharge",
+   "duration_sec": 503,
+   "art": "art/fma-discordant-discharge-the-three-venusian-goddesse_manat-the-evening-star.jpg",
+   "url": "https://freemusicarchive.org/music/discordant-discharge/the-three-venusian-goddesses/manat-the-evening-star/",
+   "credit": "Discordant Discharge - Manat The Evening Star (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "16d63f46",
+   "file": "fma-discordant-discharge-the-three-venusian-goddesse_the-yellow-planet.opus",
+   "title": "The Yellow Planet",
+   "artist": "Discordant Discharge",
+   "duration_sec": 597,
+   "art": "art/fma-discordant-discharge-the-three-venusian-goddesse_the-yellow-planet.jpg",
+   "url": "https://freemusicarchive.org/music/discordant-discharge/the-three-venusian-goddesses/the-yellow-planet/",
+   "credit": "Discordant Discharge - The Yellow Planet (CC BY 4.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-discordant-discharge-the-three-venusian-goddesse.jpg"
+}

@@ -1,0 +1,72 @@
+{
+ "id": "fma-ketsa-concrete-flowers",
+ "title": "Concrete Flowers",
+ "artist": "Ketsa",
+ "source": "fma",
+ "license": "CC BY 4.0",
+ "mood": "downtempo",
+ "energy": 0.5,
+ "tracks": [
+  {
+   "id": "4756eda3",
+   "file": "fma-ketsa-concrete-flowers_advantage-spots.opus",
+   "title": "Advantage Spots",
+   "artist": "Ketsa",
+   "duration_sec": 189,
+   "art": "art/fma-ketsa-concrete-flowers.jpg",
+   "url": "https://freemusicarchive.org/music/Ketsa/concrete-flowers/advantage-spots/",
+   "credit": "Ketsa - Advantage Spots (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "b0964a32",
+   "file": "fma-ketsa-concrete-flowers_annual-day.opus",
+   "title": "Annual Day",
+   "artist": "Ketsa",
+   "duration_sec": 195,
+   "art": "art/fma-ketsa-concrete-flowers.jpg",
+   "url": "https://freemusicarchive.org/music/Ketsa/concrete-flowers/annual-day/",
+   "credit": "Ketsa - Annual Day (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "7a3d3923",
+   "file": "fma-ketsa-concrete-flowers_i-wondered.opus",
+   "title": "I Wondered",
+   "artist": "Ketsa",
+   "duration_sec": 158,
+   "art": "art/fma-ketsa-concrete-flowers.jpg",
+   "url": "https://freemusicarchive.org/music/Ketsa/concrete-flowers/i-wondered/",
+   "credit": "Ketsa - I Wondered (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "893241c5",
+   "file": "fma-ketsa-concrete-flowers_live-more.opus",
+   "title": "Live More",
+   "artist": "Ketsa",
+   "duration_sec": 127,
+   "art": "art/fma-ketsa-concrete-flowers.jpg",
+   "url": "https://freemusicarchive.org/music/Ketsa/concrete-flowers/live-more/",
+   "credit": "Ketsa - Live More (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "a9eace51",
+   "file": "fma-ketsa-concrete-flowers_mole-soul.opus",
+   "title": "Mole Soul",
+   "artist": "Ketsa",
+   "duration_sec": 153,
+   "art": "art/fma-ketsa-concrete-flowers.jpg",
+   "url": "https://freemusicarchive.org/music/Ketsa/concrete-flowers/mole-soul/",
+   "credit": "Ketsa - Mole Soul (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "215f4bfe",
+   "file": "fma-ketsa-concrete-flowers_sad-soul.opus",
+   "title": "Sad Soul",
+   "artist": "Ketsa",
+   "duration_sec": 156,
+   "art": "art/fma-ketsa-concrete-flowers.jpg",
+   "url": "https://freemusicarchive.org/music/Ketsa/concrete-flowers/sad-soul/",
+   "credit": "Ketsa - Sad Soul (CC BY 4.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-ketsa-concrete-flowers.jpg"
+}

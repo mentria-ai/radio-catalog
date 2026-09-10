@@ -1,0 +1,52 @@
+{
+ "id": "fma-origami-repetika-emerald-waveforms",
+ "title": "Emerald Waveforms",
+ "artist": "Origami Repetika",
+ "source": "fma",
+ "license": "CC BY 4.0",
+ "mood": "chiptune",
+ "energy": 0.8,
+ "tracks": [
+  {
+   "id": "c6222160",
+   "file": "fma-origami-repetika-emerald-waveforms_frantic-remedy.opus",
+   "title": "Frantic Remedy",
+   "artist": "Origami Repetika",
+   "duration_sec": 126,
+   "art": "art/fma-origami-repetika-emerald-waveforms.jpg",
+   "url": "https://freemusicarchive.org/music/Origami_Repetika/emerald-waveforms/frantic-remedy/",
+   "credit": "Origami Repetika - Frantic Remedy (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "1c4d326e",
+   "file": "fma-origami-repetika-emerald-waveforms_hovercraft-race-day.opus",
+   "title": "Hovercraft Race Day",
+   "artist": "Origami Repetika",
+   "duration_sec": 128,
+   "art": "art/fma-origami-repetika-emerald-waveforms.jpg",
+   "url": "https://freemusicarchive.org/music/Origami_Repetika/emerald-waveforms/hovercraft-race-day/",
+   "credit": "Origami Repetika - Hovercraft Race Day (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "6c449f63",
+   "file": "fma-origami-repetika-emerald-waveforms_it-all-came-in-rushing-through-the-fios.opus",
+   "title": "(It All Came In Rushing) Through The Fios",
+   "artist": "Origami Repetika",
+   "duration_sec": 162,
+   "art": "art/fma-origami-repetika-emerald-waveforms.jpg",
+   "url": "https://freemusicarchive.org/music/Origami_Repetika/emerald-waveforms/it-all-came-in-rushing-through-the-fios/",
+   "credit": "Origami Repetika - (It All Came In Rushing) Through The Fios (CC BY 4.0) via Free Music Archive"
+  },
+  {
+   "id": "36977d98",
+   "file": "fma-origami-repetika-emerald-waveforms_scaling-the-ivory-tower.opus",
+   "title": "Scaling The Ivory Tower",
+   "artist": "Origami Repetika",
+   "duration_sec": 136,
+   "art": "art/fma-origami-repetika-emerald-waveforms.jpg",
+   "url": "https://freemusicarchive.org/music/Origami_Repetika/emerald-waveforms/scaling-the-ivory-tower/",
+   "credit": "Origami Repetika - Scaling The Ivory Tower (CC BY 4.0) via Free Music Archive"
+  }
+ ],
+ "art": "art/fma-origami-repetika-emerald-waveforms.jpg"
+}
